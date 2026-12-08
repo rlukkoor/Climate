@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 760" width="1240" height="760" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#57606a"/></marker>
+    <marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#1757ac"/></marker>
+    <marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0L10,5L0,10z" fill="#c4501a"/></marker>
+    <style>
+      .box { fill: #fff; stroke: #d0d7de; stroke-width: 1.2 }
+      .t { font-size: 15px; font-weight: 650; fill: #1f2328 }
+      .s { font-size: 12.5px; fill: #57606a }
+      .m { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; fill: #1f2328; white-space: pre }
+      .h { font-size: 12px; font-weight: 700; letter-spacing: .08em; fill: #8c959f }
+      .lane { font-size: 13px; font-weight: 700 }
+      .ln { stroke: #57606a; stroke-width: 1.6; fill: none; marker-end: url(#a) }
+      .lb { font-size: 11.5px; fill: #57606a }
+    </style>
+  </defs>
+  <rect width="1240" height="760" rx="14" fill="#ffffff"/>
+
+  <!-- column headers -->
+  <text class="h" x="40" y="42">SOURCES</text>
+  <text class="h" x="320" y="42">BUILD (YOUR MAC)</text>
+  <text class="h" x="640" y="42">CLOUDFLARE</text>
+  <text class="h" x="970" y="42">IN THE BROWSER</text>
+  <line x1="40" y1="52" x2="1200" y2="52" stroke="#eaeef2"/>
+
+  <!-- lane labels -->
+  <rect x="40" y="66" width="190" height="24" rx="12" fill="#e8f0fb"/>
+  <text class="lane" x="54" y="83" fill="#1757ac">Climate Station Explorer</text>
+  <rect x="40" y="436" width="176" height="24" rx="12" fill="#fcefe8"/>
+  <text class="lane" x="54" y="453" fill="#c4501a">Tropical Cyclone Atlas</text>
+
+  <!-- ===== explorer lane ===== -->
+  <rect class="box" x="40" y="104" width="230" height="140" rx="10"/>
+  <text class="t" x="56" y="130">NOAA GHCN Daily</text>
+  <text class="s" x="56" y="154">Daily weather from 100,000+</text>
+  <text class="s" x="56" y="171">stations, 1763 to today</text>
+  <text class="s" x="56" y="195">One CSV per year, plus the</text>
+  <text class="s" x="56" y="212">station list. NOAA updates it</text>
+  <text class="s" x="56" y="229">every day.</text>
+
+  <rect class="box" x="320" y="104" width="260" height="176" rx="10"/>
+  <text class="t" x="336" y="130">pipeline/build.py</text>
+  <text class="s" x="336" y="150">DuckDB turns the CSVs into Parquet</text>
+  <text class="m" x="336" y="176">daily/        by date</text>
+  <text class="m" x="336" y="194">by_station/   by station</text>
+  <text class="m" x="336" y="212">monthly/      summaries</text>
+  <text class="m" x="336" y="230">normals, records</text>
+  <text class="m" x="336" y="248">stations, manifest</text>
+  <text class="s" x="336" y="268">Same data in two sort orders</text>
+
+  <rect class="box" x="320" y="300" width="260" height="96" rx="10"/>
+  <text class="t" x="336" y="326">refresh.sh + upload.sh</text>
+  <text class="s" x="336" y="347">Monthly: rebuild the last 2 years,</text>
+  <text class="s" x="336" y="364">copy older years inside R2 (rclone),</text>
+  <text class="s" x="336" y="381">switch latest.json last</text>
+
+  <rect class="box" x="640" y="104" width="270" height="176" rx="10" stroke="#f38020" stroke-width="1.6"/>
+  <text class="t" x="656" y="130">R2 bucket: ghcn</text>
+  <text class="m" x="656" y="156">latest.json</text>
+  <text class="m" x="656" y="174">v20261129/</text>
+  <text class="m" x="656" y="192">  manifest.json</text>
+  <text class="m" x="656" y="210">  daily/ by_station/ monthly/ …</text>
+  <text class="s" x="656" y="236">About 7.6 GB, 1.15 billion station-days</text>
+  <text class="s" x="656" y="256">Public URL, CORS exposes Content-Range</text>
+
+  <rect class="box" x="640" y="300" width="270" height="96" rx="10" stroke="#f38020" stroke-width="1.6"/>
+  <text class="t" x="656" y="326">Pages: climate-station-explorer</text>
+  <text class="m" x="656" y="350">app/index.html</text>
+  <text class="s" x="656" y="372">One file. No server code.</text>
+
+  <rect class="box" x="970" y="104" width="230" height="292" rx="10" stroke="#1757ac" stroke-width="1.8"/>
+  <text class="t" x="986" y="130">Climate Station Explorer</text>
+  <text class="s" x="986" y="149" fill="#1757ac">climate-station-explorer.pages.dev</text>
+  <text class="s" x="986" y="176">DuckDB WASM runs SQL on the</text>
+  <text class="s" x="986" y="193">Parquet files over HTTP range</text>
+  <text class="s" x="986" y="210">requests, fetching only the row</text>
+  <text class="s" x="986" y="227">groups a query needs.</text>
+  <text class="s" x="986" y="254">Leaflet map of every station</text>
+  <text class="s" x="986" y="281">Stations · Snapshot · Storm</text>
+  <text class="s" x="986" y="298">Events · Records · SQL</text>
+
+  <!-- explorer arrows -->
+  <path class="ln" d="M270,174 H314"/>
+  <path class="ln" d="M450,280 V294"/>
+  <path class="ln" d="M580,348 H612 V196 H634"/>
+  <path class="ln" d="M910,192 H964" stroke="#1757ac" marker-end="url(#ab)"/>
+  <text class="lb" x="914" y="182">range</text>
+  <text class="lb" x="914" y="210">requests</text>
+  <path class="ln" d="M910,348 H964"/>
+  <text class="lb" x="918" y="340">serves</text>
+
+  <!-- ===== atlas lane ===== -->
+  <rect class="box" x="40" y="474" width="230" height="150" rx="10"/>
+  <text class="t" x="56" y="500">Storm best tracks</text>
+  <text class="s" x="56" y="524">HURDAT2 (NHC): Atlantic and</text>
+  <text class="s" x="56" y="541">East and Central Pacific</text>
+  <text class="s" x="56" y="565">IBTrACS: every other basin</text>
+  <text class="s" x="56" y="589">Plus JTWC b-decks, agency</text>
+  <text class="s" x="56" y="606">analyses and ERA5</text>
+
+  <rect class="box" x="320" y="474" width="260" height="150" rx="10"/>
+  <text class="t" x="336" y="500">Curated track data</text>
+  <text class="s" x="336" y="524">About 15,500 storms, 1842 to 2026,</text>
+  <text class="s" x="336" y="541">including winter storms, medicanes</text>
+  <text class="s" x="336" y="558">and Arctic lows</text>
+  <text class="s" x="336" y="582">Embedded in index.html as</text>
+  <text class="s" x="336" y="599">compressed JSON: no data server</text>
+
+  <rect class="box" x="640" y="474" width="270" height="150" rx="10" stroke="#f38020" stroke-width="1.6"/>
+  <text class="t" x="656" y="500">Pages: tropical-cyclone-atlas</text>
+  <text class="m" x="656" y="524">index.html</text>
+  <text class="m" x="656" y="542">favicons, app icons</text>
+  <text class="m" x="656" y="560">_headers</text>
+  <text class="s" x="656" y="586">_headers adds CORS so the</text>
+  <text class="s" x="656" y="603">explorer can read the tracks</text>
+
+  <rect class="box" x="970" y="474" width="230" height="150" rx="10" stroke="#c4501a" stroke-width="1.8"/>
+  <text class="t" x="986" y="500">Tropical Cyclone Atlas</text>
+  <text class="s" x="986" y="519" fill="#c4501a">tropical-cyclone-atlas.pages.dev</text>
+  <text class="s" x="986" y="546">Maps and a 3D globe, all in</text>
+  <text class="s" x="986" y="563">one file</text>
+  <text class="s" x="986" y="590">Hurricanes · Typhoons &amp; Cyclones</text>
+  <text class="s" x="986" y="607">Globe · Seasons · Records · more</text>
+
+  <path class="ln" d="M270,549 H314"/>
+  <path class="ln" d="M580,549 H634"/>
+  <path class="ln" d="M910,549 H964"/>
+  <text class="lb" x="918" y="541">serves</text>
+
+  <!-- links between the two sites -->
+  <path class="ln" d="M1050,396 V468" stroke="#1757ac" marker-end="url(#ab)"/>
+  <text class="lb" x="1056" y="424" fill="#1757ac">Storms nearby</text>
+  <path class="ln" d="M1150,474 V402" stroke="#c4501a" marker-end="url(#ao)"/>
+  <text class="lb" x="1156" y="436" fill="#c4501a" text-anchor="start">Ground</text>
+  <text class="lb" x="1156" y="450" fill="#c4501a">obs</text>
+  <path d="M910,500 C940,500 935,380 964,360" stroke="#c4501a" stroke-width="1.6" fill="none" stroke-dasharray="5 4" marker-end="url(#ao)"/>
+  <text class="lb" x="918" y="436" fill="#c4501a">storm picker</text>
+  <text class="lb" x="918" y="450" fill="#c4501a">loads tracks</text>
+
+  <!-- ===== tooling ===== -->
+  <line x1="40" y1="650" x2="1200" y2="650" stroke="#eaeef2"/>
+  <rect x="320" y="666" width="590" height="66" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text class="t" x="336" y="692">deploy.sh</text>
+  <text class="s" x="336" y="714">Unzips updates into the Climate folder, then deploys each site that changed (wrangler)</text>
+  <path class="ln" d="M775,666 V630"/>
+  <text class="lb" x="783" y="643">to both Pages projects</text>
+  <rect x="970" y="666" width="230" height="66" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text class="t" x="986" y="692">GitHub</text>
+  <text class="s" x="986" y="714">Source and docs only</text>
+  <rect x="40" y="666" width="230" height="66" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+  <text class="t" x="56" y="692">Basemap</text>
+  <text class="s" x="56" y="714">CARTO tiles (OSM fallback)</text>
+</svg>

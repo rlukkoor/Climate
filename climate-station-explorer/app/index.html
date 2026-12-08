@@ -1,0 +1,1956 @@
+es<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Climate Station Explorer</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+CiAgPHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxNzU3YWMiLz4KICA8cmVjdCB4PSI5IiB5PSIzOCIgd2lkdGg9IjYiIGhlaWdodD0iMTYiIHJ4PSIyIiBmaWxsPSIjOWRjOGY3Ii8+CiAgPHJlY3QgeD0iMTcuNSIgeT0iMzAiIHdpZHRoPSI2IiBoZWlnaHQ9IjI0IiByeD0iMiIgZmlsbD0iIzlkYzhmNyIvPgogIDxyZWN0IHg9IjI2IiB5PSI0MiIgd2lkdGg9IjYiIGhlaWdodD0iMTIiIHJ4PSIyIiBmaWxsPSIjOWRjOGY3Ii8+CiAgPHJlY3QgeD0iNDAiIHk9IjgiIHdpZHRoPSIxMiIgaGVpZ2h0PSIzNiIgcng9IjYiIGZpbGw9IiNmZmYiLz4KICA8Y2lyY2xlIGN4PSI0NiIgY3k9IjQ3IiByPSI5LjUiIGZpbGw9IiNmZmYiLz4KICA8cmVjdCB4PSI0My41IiB5PSIyMCIgd2lkdGg9IjUiIGhlaWdodD0iMjYiIHJ4PSIyLjUiIGZpbGw9IiNlYzQ2NDciLz4KICA8Y2lyY2xlIGN4PSI0NiIgY3k9IjQ3IiByPSI2IiBmaWxsPSIjZWM0NjQ3Ii8+Cjwvc3ZnPgo=">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<meta name="theme-color" content="#1757ac">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<style>
+:root {
+  --bg: #f9f9f9; --surface: #ffffff; --ink: #191919; --ink2: #666666; --line: #e7e7e7; --axis: #c2c2c2;
+  --accent: #257de0; --tmax: #ec4647; --tmin: #257de0; --prcp: #00b894; --snow: #6a4ce2; --wind: #f47230;
+  --track: #f47230; --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; font: 14px/1.45 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; }
+#app { display: grid; grid-template-columns: 390px 1fr; grid-template-rows: 52px 1fr; height: 100vh; }
+header { grid-column: 1 / 3; display: flex; align-items: center; gap: 16px; padding: 0 16px; background: var(--surface); border-bottom: 1px solid var(--line); }
+header h1 { font-size: 16px; margin: 0; font-weight: 650; letter-spacing: .1px; }
+header .meta { color: var(--ink2); font-size: 12.5px; }
+header .spacer { flex: 1; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.seg button { border: 0; background: transparent; padding: 4px 10px; font-size: 12.5px; }
+.seg button.on { background: var(--ink); color: #fff; }
+.iconbtn { border: 1px solid var(--line); background: var(--surface); border-radius: 8px; padding: 4px 9px; font-size: 12.5px; }
+.iconbtn:hover { background: #f2f2f2; }
+aside { background: var(--surface); border-right: 1px solid var(--line); display: flex; flex-direction: column; min-height: 0; }
+nav.tabs { display: flex; border-bottom: 1px solid var(--line); }
+nav.tabs button { flex: 1; border: 0; background: transparent; padding: 10px 0; font-size: 13px; font-weight: 550; color: var(--ink2); border-bottom: 2px solid transparent; }
+nav.tabs button.on { color: var(--ink); border-bottom-color: var(--ink); }
+.panel { display: none; overflow: auto; padding: 14px 16px 24px; flex: 1; min-height: 0; }
+.panel.on { display: block; }
+.panel h3 { font-size: 12px; text-transform: uppercase; letter-spacing: .6px; color: var(--ink2); margin: 18px 0 8px; font-weight: 600; }
+.panel h3:first-child { margin-top: 2px; }
+label.row, .row { display: flex; align-items: center; gap: 8px; margin: 6px 0; }
+.row > span.k { width: 92px; color: var(--ink2); font-size: 13px; flex: none; }
+input[type=text], input[type=number], input[type=date], input[type=month], select, textarea {
+  border: 1px solid var(--line); border-radius: 8px; padding: 6px 8px; background: #fff; min-width: 0; }
+input[type=number] { width: 84px; }
+input:focus, select:focus, textarea:focus { outline: 2px solid #9dc8f7; border-color: #84b9f3; }
+.grow { flex: 1; }
+.btn { border: 1px solid var(--ink); background: var(--ink); color: #fff; border-radius: 8px; padding: 6px 14px; font-weight: 550; }
+.btn.ghost { background: #fff; color: var(--ink); border-color: var(--line); }
+.btn:disabled { opacity: .5; cursor: default; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip { display: inline-flex; align-items: center; gap: 5px; border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; font-size: 12.5px; user-select: none; cursor: pointer; }
+.chip input { margin: 0; }
+.muted { color: var(--ink2); }
+.small { font-size: 12.5px; }
+.mono { font-family: var(--mono); font-size: 12px; }
+.results { margin-top: 6px; border: 1px solid var(--line); border-radius: 8px; max-height: 260px; overflow: auto; display: none; }
+.results div { padding: 6px 10px; border-bottom: 1px solid var(--line); cursor: pointer; }
+.results div:last-child { border-bottom: 0; }
+.results div:hover { background: #f4f8fe; }
+.results b { font-weight: 550; }
+#map { position: relative; min-height: 0; }
+#mapEl { position: absolute; inset: 0; background: #eef0f2; }
+#stationCanvas { position: absolute; left: 0; top: 0; pointer-events: none; z-index: 450; }
+#tip { position: absolute; z-index: 900; pointer-events: none; background: rgba(25,25,25,.92); color: #fff; padding: 5px 8px; border-radius: 6px; font-size: 12px; display: none; max-width: 280px; white-space: nowrap; }
+#legend { position: absolute; left: 12px; bottom: 22px; z-index: 800; background: rgba(255,255,255,.95); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; font-size: 12px; min-width: 210px; }
+#legend .bar { height: 10px; border-radius: 3px; margin: 5px 0 3px; }
+#legend .ticks { display: flex; justify-content: space-between; color: var(--ink2); }
+#legend .sw { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 5px; vertical-align: -1px; }
+#netstat { position: absolute; right: 12px; bottom: 22px; z-index: 800; background: rgba(25,25,25,.88); color: #fff; border-radius: 8px; padding: 6px 10px; font: 12px var(--mono); max-width: 420px; }
+#netstat b { color: #9dc8f7; font-weight: 500; }
+#drawer { position: absolute; top: 0; right: 0; bottom: 0; width: min(600px, 100%); z-index: 850; background: var(--surface); border-left: 1px solid var(--line); box-shadow: -8px 0 24px rgba(0,0,0,.06); transform: translateX(105%); transition: transform .2s ease; display: flex; flex-direction: column; }
+#drawer.open { transform: none; }
+#drawer .hd { padding: 14px 18px 10px; border-bottom: 1px solid var(--line); }
+#drawer .hd h2 { margin: 0; font-size: 18px; font-weight: 650; }
+#drawer .hd .sub { color: var(--ink2); font-size: 12.5px; margin-top: 2px; }
+#drawer .hd .acts { display: flex; gap: 6px; margin-top: 10px; flex-wrap: wrap; align-items: center; }
+#drawer .bd { overflow: auto; padding: 6px 18px 30px; flex: 1; }
+#drawer .close { position: absolute; right: 12px; top: 12px; border: 0; background: transparent; font-size: 22px; line-height: 1; color: var(--ink2); }
+.badge { display: inline-block; font-size: 11px; border: 1px solid var(--line); border-radius: 5px; padding: 0 5px; margin-left: 4px; color: var(--ink2); vertical-align: 2px; font-weight: 500; }
+.tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 12px 0 4px; }
+.tile { border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; }
+.tile .k { font-size: 11.5px; color: var(--ink2); }
+.tile .v { font-size: 19px; font-weight: 650; margin-top: 1px; }
+.tile .d { font-size: 11.5px; color: var(--ink2); }
+.chart { margin: 4px 0 6px; position: relative; }
+.chart h4 { margin: 18px 0 2px; font-size: 13.5px; font-weight: 620; }
+.chart .cap { font-size: 12px; color: var(--ink2); margin-bottom: 4px; }
+.chart .lg { display: flex; gap: 14px; font-size: 12px; color: var(--ink2); margin: 2px 0 4px; flex-wrap: wrap; }
+.chart .lg i { display: inline-block; width: 14px; height: 3px; border-radius: 2px; vertical-align: 3px; margin-right: 5px; }
+.chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.chart text { font-size: 10.5px; fill: var(--ink2); }
+.ctip { position: absolute; pointer-events: none; background: rgba(25,25,25,.93); color: #fff; border-radius: 6px; padding: 5px 8px; font-size: 12px; white-space: nowrap; display: none; z-index: 5; }
+.ctip .r { display: flex; gap: 10px; justify-content: space-between; }
+.ctip i { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 5px; }
+table.grid { border-collapse: collapse; width: 100%; font-size: 12.5px; }
+table.grid th, table.grid td { padding: 4px 7px; border-bottom: 1px solid var(--line); text-align: left; white-space: nowrap; }
+table.grid th { position: sticky; top: 0; background: #fafafa; font-weight: 600; cursor: pointer; }
+table.grid td.n, table.grid th.n { text-align: right; font-variant-numeric: tabular-nums; }
+table.grid tr.click:hover td { background: #f4f8fe; cursor: pointer; }
+.tablewrap { border: 1px solid var(--line); border-radius: 8px; overflow: auto; max-height: 340px; margin-top: 8px; }
+#sqlText { width: 100%; min-height: 170px; font: 12.5px/1.5 var(--mono); resize: vertical; tab-size: 2; }
+.err { color: #b42318; background: #fef3f2; border: 1px solid #fecdca; border-radius: 8px; padding: 8px 10px; font: 12px var(--mono); white-space: pre-wrap; margin-top: 8px; }
+.note { background: #f4f8fe; border: 1px solid #d6e6fb; border-radius: 8px; padding: 8px 10px; font-size: 12.5px; margin-top: 10px; }
+details { margin-top: 10px; }
+details summary { cursor: pointer; color: var(--ink2); font-size: 13px; }
+code { font-family: var(--mono); font-size: 12px; background: #f3f3f3; padding: 1px 4px; border-radius: 4px; }
+.kv { display: grid; grid-template-columns: auto 1fr; gap: 3px 12px; font-size: 12.5px; }
+.kv .k { color: var(--ink2); }
+#boot { position: fixed; inset: 0; z-index: 2000; background: rgba(249,249,249,.97); display: flex; align-items: center; justify-content: center; }
+#boot .card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 22px 26px; width: min(560px, 92vw); }
+#boot h2 { margin: 0 0 6px; font-size: 18px; }
+#boot .steps div { font-size: 13px; color: var(--ink2); margin: 3px 0; }
+#boot .steps div.done { color: var(--ink); }
+#boot .steps div.done::before { content: "✓ "; color: #0aac23; }
+#boot .steps div.cur::before { content: "… "; }
+.spinner { display: inline-block; width: 12px; height: 12px; border: 2px solid #cce3fd; border-top-color: var(--accent); border-radius: 50%; animation: spin .8s linear infinite; vertical-align: -2px; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.leaflet-container { font: inherit; }
+@media (max-width: 900px) { #app { grid-template-columns: 1fr; grid-template-rows: 52px 46vh 1fr; } header { grid-column: 1; } aside { grid-row: 3; } #map { grid-row: 2; } }
+</style>
+</head>
+<body>
+<div id="app">
+  <header>
+    <h1>Climate Station Explorer</h1>
+    <span class="meta" id="meta">GHCN Daily in your browser</span>
+    <span class="spacer"></span>
+    <span class="seg" id="unitSeg"><button data-u="metric">°C · mm</button><button data-u="us">°F · in</button></span>
+    <button class="iconbtn" id="dataBtn" title="Data source">Data</button>
+  </header>
+
+  <aside>
+    <nav class="tabs" id="tabs">
+      <button data-tab="stations">Stations</button>
+      <button data-tab="snapshot">Snapshot</button>
+      <button data-tab="storm">Storm</button>
+      <button data-tab="events">Events</button>
+      <button data-tab="records">Records</button>
+      <button data-tab="sql">SQL</button>
+    </nav>
+
+    <!-- ============ Stations ============ -->
+    <section class="panel" id="p-stations">
+      <h3>Find a station</h3>
+      <input type="text" id="search" placeholder="Name, ID, state or country" style="width:100%" autocomplete="off">
+      <div class="results" id="searchResults"></div>
+
+      <h3>Filter</h3>
+      <div class="row"><span class="k">Active</span><input type="number" id="fFrom" min="1763"> <span class="muted">to</span> <input type="number" id="fTo" min="1763"></div>
+      <div class="row"><span class="k">Min record</span><input type="range" id="fYears" min="0" max="150" step="5" value="0" class="grow"><span id="fYearsV" class="small" style="width:56px">any</span></div>
+      <div class="row"><span class="k">Country</span><select id="fCountry" class="grow"><option value="">All countries</option></select></div>
+      <div class="row"><span class="k">Network</span><select id="fNet" class="grow">
+        <option value="">All</option><option value="HCN">US Historical Climatology Network</option>
+        <option value="CRN">US Climate Reference Network</option><option value="GSN">GCOS Surface Network</option>
+        <option value="W">Airport / WBAN (…W ids)</option></select></div>
+      <div class="row" style="align-items:flex-start"><span class="k">Measures</span>
+        <div class="chips">
+          <label class="chip"><input type="checkbox" data-el="t"> Temperature</label>
+          <label class="chip"><input type="checkbox" data-el="p"> Precipitation</label>
+          <label class="chip"><input type="checkbox" data-el="s"> Snow</label>
+          <label class="chip"><input type="checkbox" data-el="w"> Wind</label>
+        </div>
+      </div>
+      <div class="row"><span class="k">Color by</span><select id="colorBy" class="grow">
+        <option value="length">Years of record</option><option value="status">Currently reporting</option>
+        <option value="first">First year of data</option><option value="elev">Elevation</option></select></div>
+      <p class="small muted" id="filterCount" style="margin-top:10px"></p>
+
+      <h3>About the data</h3>
+      <div class="small muted" id="aboutData"></div>
+    </section>
+
+    <!-- ============ Snapshot ============ -->
+    <section class="panel" id="p-snapshot">
+      <h3>Map every station at one moment</h3>
+      <div class="row"><span class="k">Resolution</span><span class="seg" id="snapMode"><button data-m="day">Day</button><button data-m="month">Month</button></span></div>
+      <div id="snapDay">
+        <div class="row"><span class="k">Measure</span><select id="snapVarD" class="grow">
+          <option value="tmax">High temperature</option><option value="tmin">Low temperature</option>
+          <option value="prcp">Precipitation</option><option value="snow">Snowfall</option>
+          <option value="snwd">Snow depth</option><option value="gust">Peak gust</option></select></div>
+        <div class="row"><span class="k">Date</span><input type="date" id="snapDate" class="grow">
+          <button class="iconbtn" id="dPrev" title="Previous day">‹</button><button class="iconbtn" id="dNext" title="Next day">›</button></div>
+      </div>
+      <div id="snapMonth" style="display:none">
+        <div class="row"><span class="k">Measure</span><select id="snapVarM" class="grow">
+          <option value="tanom">Mean temperature anomaly</option><option value="txanom">High temperature anomaly</option>
+          <option value="ppct">Precipitation, % of normal</option><option value="prcp">Precipitation total</option>
+          <option value="tmean">Mean temperature</option></select></div>
+        <div class="row"><span class="k">Month</span><input type="month" id="snapMonthIn" class="grow">
+          <button class="iconbtn" id="mPrev" title="Previous month">‹</button><button class="iconbtn" id="mNext" title="Next month">›</button></div>
+      </div>
+      <div class="row" style="margin-top:10px"><button class="btn" id="snapRun">Map it</button><button class="btn ghost" id="snapPlay">Play</button><button class="btn ghost" id="snapClear">Clear</button></div>
+      <div id="snapOut" class="small" style="margin-top:12px"></div>
+      <details><summary>Query</summary><pre class="mono" id="snapSql" style="white-space:pre-wrap"></pre></details>
+      <div class="note">Each day map reads one year file, and only the row groups covering that date, because those files are sorted by date. Month maps use the much smaller monthly summaries. Anomalies compare against each station's 1991 to 2020 normal.</div>
+    </section>
+
+    <!-- ============ Storm ============ -->
+    <section class="panel" id="p-storm">
+      <h3>Ground truth for a tropical cyclone</h3>
+      <p class="small muted" style="margin-top:0">Every station near the track is matched to the moment the storm passed closest, then its rain and wind are totalled over the 36 hours either side.</p>
+      <div id="pkBox" style="display:none">
+        <h3>Pick a storm</h3>
+        <div class="row"><span class="k">Year</span><input type="number" id="pkYear" min="1763" max="2100"><input type="text" id="pkName" class="grow" placeholder="Name (optional)" autocomplete="off"></div>
+        <div class="results" id="pkList" style="max-height:300px"></div>
+        <p class="small muted" id="pkMsg" style="margin:6px 0 0"></p>
+        <h3>Or paste a track</h3>
+      </div>
+      <div class="row"><span class="k">Name</span><input type="text" id="stName" class="grow" placeholder="e.g. Wilma 2005"></div>
+      <textarea id="stPts" rows="5" style="width:100%" class="mono" placeholder="Paste the track table from the Hurricane Track Archive (put the year in Name), or one lat,lon,YYYYMMDDHH point per line"></textarea>
+      <div class="row"><span class="k">Radius</span><input type="range" id="stR" min="25" max="400" step="25" value="150" class="grow"><span id="stRV" class="small" style="width:60px"></span></div>
+      <div class="row"><button class="btn" id="stRun">Find observations</button><button class="btn ghost" id="stClear">Clear</button></div>
+      <div id="stOut" style="margin-top:10px"></div>
+      <details><summary>Query</summary><pre class="mono" id="stSql" style="white-space:pre-wrap"></pre></details>
+      <div class="note">GHCN days are local observation days. Many volunteer observers read their gauge in the morning, so a day's total can include rain from the previous evening. Wind gusts are only reported by airport and automated stations.</div>
+    </section>
+
+    <!-- ============ Events ============ -->
+    <section class="panel" id="p-events">
+      <h3>Extremes in a place and time</h3>
+      <p class="small muted" style="margin-top:0">Pick dates and an area to list the hottest, coldest, wettest, snowiest and windiest readings any station recorded.</p>
+      <div class="row"><span class="k">From</span><input type="date" id="evFrom" class="grow"></div>
+      <div class="row"><span class="k">To</span><input type="date" id="evTo" class="grow"></div>
+      <div class="row"><span class="k">Area</span><span class="seg" id="evArea"><button data-a="view" class="on">Map view</button><button data-a="box">Draw a box</button></span></div>
+      <p class="small muted" id="evAreaMsg" style="margin:2px 0 0 100px">Uses whatever the map shows when you press Find.</p>
+      <div class="row" style="margin-top:10px"><button class="btn" id="evRun">Find extremes</button><button class="btn ghost" id="evClear">Clear</button></div>
+      <div class="row"><span class="k">Map</span><select id="evMap" class="grow">
+        <option value="tx">Highest temperature</option><option value="tn">Lowest temperature</option>
+        <option value="p">Total precipitation</option><option value="pmax">Wettest day</option>
+        <option value="sn">Total snowfall</option><option value="g">Peak gust</option></select></div>
+      <div id="evOut" class="small" style="margin-top:10px"></div>
+      <details><summary>Query</summary><pre class="mono" id="evSql" style="white-space:pre-wrap"></pre></details>
+      <div class="note">Reads only the year files the dates fall in, and only the row groups for those dates. Up to a year at a time; for a big area, shorten the dates or zoom in.</div>
+    </section>
+
+    <!-- ============ Records ============ -->
+    <section class="panel" id="p-records">
+      <h3>Records broken lately</h3>
+      <p class="small muted" style="margin-top:0">Stations whose latest readings beat their hottest, coldest or wettest day on record, for the calendar month or for all time.</p>
+      <div class="row"><span class="k">Period</span><span class="seg" id="recPeriod"><button data-d="7" class="on">Last 7 days</button><button data-d="30">Last 30 days</button></span></div>
+      <div class="row"><span class="k">Min record</span><select id="recMin" class="grow"><option value="30">30 years or more</option><option value="50">50 years or more</option><option value="75">75 years or more</option><option value="100">100 years or more</option></select></div>
+      <div class="row" style="margin-top:10px"><button class="btn" id="recRun">Find records</button><button class="btn ghost" id="recClear">Clear</button></div>
+      <div id="recOut" class="small" style="margin-top:10px"></div>
+      <details><summary>Query</summary><pre class="mono" id="recSql" style="white-space:pre-wrap"></pre></details>
+      <div class="note">Each reading is compared with everything the station reported before it: <code>records.parquet</code> holds each station's monthly records up to two years ago, and the newer monthly and daily files fill in the rest. A tie is not a record. Open any station to see every record it set in a given year.</div>
+    </section>
+
+    <!-- ============ SQL ============ -->
+    <section class="panel" id="p-sql">
+      <h3>Run SQL against the archive</h3>
+      <div class="row"><select id="sqlEx" class="grow"><option value="">Examples…</option></select></div>
+      <textarea id="sqlText" spellcheck="false"></textarea>
+      <div class="row"><button class="btn" id="sqlRun">Run</button><span class="small muted">Ctrl or ⌘ + Enter</span><span class="grow"></span><button class="btn ghost" id="sqlCsv" disabled>CSV</button></div>
+      <div id="sqlMsg"></div>
+      <div class="tablewrap" id="sqlTableWrap" style="display:none"></div>
+      <details open><summary>Tables and helpers</summary>
+        <div class="small" style="margin-top:6px">
+          <p><code>stations</code> one row per station: id, name, state, cc, country, lat, lon, elev, first_date, last_date, n_days, n_tmax … n_wsf5, shard.</p>
+          <p><code>daily(2005)</code> or <code>daily(1990, 2020)</code> every station-day in those years. Columns: id, date, year, tmax, tmin, tavg (°C), prcp (mm), snow, snwd (mm), awnd, wsf2, wsf5 (m/s), qc.</p>
+          <p><code>station('USW00094728')</code> one station's full history, same columns. Reads a single shard file.</p>
+          <p><code>monthly(2023)</code> or <code>monthly(1950, 2023)</code> station-month summaries: id, year, month, tmax, tmin, tavg, tmean, tmax_hi, tmin_lo, prcp, prcp_max, snow, n_tmax, n_tmin, n_prcp, n_snow.</p>
+          <p><code>normals</code> 1991 to 2020 monthly normals: id, month, tmax, tmin, tmean, prcp, snow, years_t, years_p.</p>
+          <p class="muted">Helpers expand into <code>read_parquet([...])</code> over exactly the files you need, because each file costs a round trip. Return an <code>id</code> column and a numeric <code>value</code> column and the result is drawn on the map.</p>
+        </div>
+      </details>
+    </section>
+  </aside>
+
+  <main id="map">
+    <div id="mapEl"></div>
+    <canvas id="stationCanvas"></canvas>
+    <div id="tip"></div>
+    <div id="legend"></div>
+    <div id="netstat">starting DuckDB…</div>
+    <div id="drawer">
+      <button class="close" id="drawerClose" title="Close">×</button>
+      <div class="hd" id="drawerHd"></div>
+      <div class="bd" id="drawerBd"></div>
+    </div>
+  </main>
+</div>
+
+<div id="boot"><div class="card">
+  <h2>Climate Station Explorer</h2>
+  <div class="small muted" style="margin-bottom:10px">A century of NOAA daily weather, queried with real SQL in your browser. No server.</div>
+  <div class="steps" id="bootSteps"></div>
+  <div id="bootErr"></div>
+</div></div>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script type="module">
+// =====================================================================================
+//  Config
+// =====================================================================================
+const DUCKDB_VERSION = '1.32.0';
+// Where build.py output lives on R2 (the folder that holds latest.json). Override with ?data=URL
+const DEFAULT_DATA_URL = 'https://pub-67b368e59d264f9381b90040bd70f5ca.r2.dev/';
+// The Hurricane Track Archive, for "Storms nearby" links on each station (leave '' to hide)
+const HURRICANE_URL = 'https://tropical-cyclone-atlas.pages.dev/';
+// Free CARTO basemap key from carto.com/basemaps/apikey (leave '' to use OpenStreetMap tiles)
+const CARTO_KEY = 'cb1_3o6i_5_4c2ff82d3748c0b6c8cbe2f4';
+// DuckDB loads its Parquet reader from extensions.duckdb.org on first use. To self host it, copy
+// <repo>/v{duckdb version}/wasm_eh/parquet.duckdb_extension.wasm (and wasm_mvp) to R2 and set the repo URL here.
+const EXTENSION_REPO = '';
+
+const qs = new URLSearchParams(location.search);
+if (qs.get('data')) localStorage.setItem('cse.data', qs.get('data'));
+let DATA = (localStorage.getItem('cse.data') || DEFAULT_DATA_URL).replace(/\/?$/, '/');
+
+// =====================================================================================
+//  Small helpers
+// =====================================================================================
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const sqlStr = s => "'" + String(s).replace(/'/g, "''") + "'";
+const fmtInt = n => n == null ? '' : Math.round(n).toLocaleString('en-US');
+const fmtBytes = b => b < 1e3 ? b + ' B' : b < 1e6 ? (b / 1e3).toFixed(1) + ' kB' : b < 1e9 ? (b / 1e6).toFixed(1) + ' MB' : (b / 1e9).toFixed(2) + ' GB';
+const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
+const pad2 = n => String(n).padStart(2, '0');
+const isoDay = d => `${d.getUTCFullYear()}-${pad2(d.getUTCMonth() + 1)}-${pad2(d.getUTCDate())}`;
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+// accent and case insensitive matching: "Akará" and "akara" compare equal
+const fold = s => String(s ?? '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const fmtDate = s => { if (!s) return ''; const [y, m, d] = s.split('-'); return `${+d} ${MONTHS[+m - 1]} ${y}`; };
+
+// ---------- units
+let UNITS = localStorage.getItem('cse.units') || 'metric';
+const U = {
+  t: v => v == null ? null : UNITS === 'us' ? v * 9 / 5 + 32 : v,      // input °C
+  dt: v => v == null ? null : UNITS === 'us' ? v * 9 / 5 : v,          // temperature difference
+  p: v => v == null ? null : UNITS === 'us' ? v / 25.4 : v,             // input mm
+  s: v => v == null ? null : UNITS === 'us' ? v / 25.4 : v / 10,        // snow: input mm, show cm or in
+  w: v => v == null ? null : UNITS === 'us' ? v * 2.23694 : v * 3.6,    // input m/s, show km/h or mph
+  get tu() { return UNITS === 'us' ? '°F' : '°C'; },
+  get pu() { return UNITS === 'us' ? 'in' : 'mm'; },
+  get su() { return UNITS === 'us' ? 'in' : 'cm'; },
+  get wu() { return UNITS === 'us' ? 'mph' : 'km/h'; },
+};
+const fT = (v, d = 1) => v == null || isNaN(v) ? '·' : U.t(v).toFixed(d) + U.tu;
+const fDT = (v, d = 1) => v == null || isNaN(v) ? '·' : (U.dt(v) > 0 ? '+' : '') + U.dt(v).toFixed(d) + '°';
+const fP = v => v == null || isNaN(v) ? '·' : U.p(v).toFixed(UNITS === 'us' ? 2 : 1) + ' ' + U.pu;
+const fS = v => v == null || isNaN(v) ? '·' : U.s(v).toFixed(1) + ' ' + U.su;
+const fW = v => v == null || isNaN(v) ? '·' : U.w(v).toFixed(0) + ' ' + U.wu;
+
+// ---------- colors (validated ramps; sequential = one hue, diverging = two hues around neutral gray)
+const BLUE = ['#cce3fd', '#9dc8f7', '#6aabf1', '#338ced', '#2370cd', '#1757ac', '#0e3d7e'];
+const DIV = ['#0e3d7e', '#1b64be', '#519ced', '#9dc8f7', '#e6e6e6', '#f6b9b9', '#ef7b7b', '#dc3c3d', '#9e1f20'];
+function hexRgb(h) { const n = parseInt(h.slice(1), 16); return [n >> 16, (n >> 8) & 255, n & 255]; }
+function ramp(stops) {
+  const rgb = stops.map(hexRgb);
+  return t => {
+    t = clamp(isFinite(t) ? t : 0, 0, 1) * (rgb.length - 1);
+    const i = Math.min(rgb.length - 2, Math.floor(t)), f = t - i, a = rgb[i], b = rgb[i + 1];
+    return `rgb(${Math.round(a[0] + (b[0] - a[0]) * f)},${Math.round(a[1] + (b[1] - a[1]) * f)},${Math.round(a[2] + (b[2] - a[2]) * f)})`;
+  };
+}
+const seqBlue = ramp(BLUE), diverging = ramp(DIV);
+const gradientCss = stops => `linear-gradient(90deg, ${stops.join(',')})`;
+function quantile(arr, q) { if (!arr.length) return 0; const s = Float64Array.from(arr).sort(); return s[Math.min(s.length - 1, Math.max(0, Math.floor(q * (s.length - 1))))]; }
+
+// =====================================================================================
+//  DuckDB WASM, with a tiny network meter injected into its worker
+// =====================================================================================
+// The worker reads Parquet with synchronous XHR range requests. Wrapping XHR inside the worker
+// lets us show exactly how many requests and bytes each query costs.
+const NET_PATCH = `
+const __net = new BroadcastChannel('cse-net');
+const __X = self.XMLHttpRequest;
+self.XMLHttpRequest = class extends __X {
+  open(m, u, ...r) { this.__m = m; this.__u = u; return super.open(m, u, ...r); }
+  setRequestHeader(k, v) { if (String(k).toLowerCase() === 'range') this.__r = v; return super.setRequestHeader(k, v); }
+  send(...a) {
+    this.addEventListener('loadend', () => {
+      let b = 0;
+      try { const r = this.response; b = r ? (r.byteLength ?? (typeof r === 'string' ? r.length : 0)) : 0; } catch (e) {}
+      __net.postMessage({ m: this.__m, u: String(this.__u), r: this.__r || '', b, s: this.status });
+    });
+    return super.send(...a);
+  }
+};
+const __f = self.fetch && self.fetch.bind(self);
+if (__f) self.fetch = async (...a) => {
+  const r = await __f(...a);
+  try {
+    const u = typeof a[0] === 'string' ? a[0] : a[0].url;
+    __net.postMessage({ m: (a[1] && a[1].method) || 'GET', u: String(u), r: '', b: +r.headers.get('content-length') || 0, s: r.status });
+  } catch (e) {}
+  return r;
+};`;
+const net = { reqs: 0, bytes: 0, files: new Set() };
+new BroadcastChannel('cse-net').onmessage = e => { net.reqs++; net.bytes += e.data.b; net.files.add(e.data.u.split('?')[0]); };
+
+let db, conn;
+async function initDuckDB() {
+  const duckdb = await import(`https://cdn.jsdelivr.net/npm/@duckdb/duckdb-wasm@${DUCKDB_VERSION}/+esm`);
+  const bundle = await duckdb.selectBundle(duckdb.getJsDelivrBundles());
+  const workerUrl = URL.createObjectURL(new Blob([`${NET_PATCH}\nimportScripts("${bundle.mainWorker}");`], { type: 'text/javascript' }));
+  db = new duckdb.AsyncDuckDB(new duckdb.VoidLogger(), new Worker(workerUrl));
+  await db.instantiate(bundle.mainModule, bundle.pthreadWorker);
+  URL.revokeObjectURL(workerUrl);
+  conn = await db.connect();
+  const settings = ['SET enable_http_metadata_cache = true', 'SET enable_object_cache = true'];
+  if (EXTENSION_REPO) settings.push(`SET custom_extension_repository = '${EXTENSION_REPO.replace(/\/$/, '')}'`);
+  for (const s of settings) {
+    try { await conn.query(s); } catch (e) { /* older engines */ }
+  }
+}
+
+// Arrow -> plain JS rows (BigInt -> Number, dates -> ISO strings)
+function toRows(res) {
+  const fields = res.schema.fields.map(f => ({ name: f.name, t: String(f.type) }));
+  const out = [];
+  for (const r of res) {
+    const o = {};
+    for (const f of fields) {
+      let v = r[f.name];
+      if (typeof v === 'bigint') v = Number(v);
+      else if (v != null && /^Date/.test(f.t)) v = new Date(v).toISOString().slice(0, 10);
+      else if (v != null && /^Timestamp/.test(f.t)) v = new Date(Number(v)).toISOString().replace('.000Z', 'Z');
+      else if (v != null && /^Decimal/.test(f.t)) v = Number(v);
+      o[f.name] = v;
+    }
+    out.push(o);
+  }
+  return out;
+}
+
+let lastStat = '';
+async function query(sql, { label = 'query', quiet = false } = {}) {
+  const r0 = net.reqs, b0 = net.bytes; net.files = new Set();
+  const t0 = performance.now();
+  let res;
+  try { res = await conn.query(sql); }
+  finally {
+    await new Promise(r => setTimeout(r, 30)); // let the last network messages arrive
+    const ms = performance.now() - t0;
+    const reqs = net.reqs - r0, bytes = net.bytes - b0;
+    lastStat = `${label}: <b>${ms < 1000 ? Math.round(ms) + ' ms' : (ms / 1000).toFixed(1) + ' s'}</b> · ${reqs} requests · ${net.files.size} files · ${fmtBytes(bytes)} fetched`;
+    if (!quiet) $('#netstat').innerHTML = lastStat;
+  }
+  return res;
+}
+const rowsOf = async (sql, opt) => toRows(await query(sql, opt));
+
+// =====================================================================================
+//  Data layout (from manifest.json written by build.py)
+// =====================================================================================
+let M = null, BASE = '';
+const yearSet = new Set(), monthlySet = new Set();
+const dailyUrl = y => `${BASE}daily/year=${y}/data.parquet`;
+const monthlyUrl = y => `${BASE}monthly/year=${y}/data.parquet`;
+const shardUrl = k => `${BASE}by_station/shard=${k}/data.parquet`;
+const DAILY_COLS = `id, date, year, tmax / 10.0 AS tmax, tmin / 10.0 AS tmin, tavg / 10.0 AS tavg, prcp / 10.0 AS prcp,
+  snow, snwd, awnd / 10.0 AS awnd, wsf2 / 10.0 AS wsf2, wsf5 / 10.0 AS wsf5, qc`;
+
+function yearsBetween(a, b, set) {
+  const out = []; for (let y = a; y <= b; y++) if (set.has(y)) out.push(y); return out;
+}
+// SQL console helpers -> exact file lists
+function expandHelpers(sql) {
+  return sql
+    .replace(/\bdaily\s*\(\s*(\d{4})\s*(?:,\s*(\d{4})\s*)?\)/gi, (_, a, b) => {
+      const ys = yearsBetween(+a, +(b || a), yearSet);
+      if (!ys.length) throw new Error(`No daily files for ${a}${b ? ' to ' + b : ''}. Data covers ${M.years[0].year} to ${M.years.at(-1).year}.`);
+      return `(SELECT ${DAILY_COLS} FROM read_parquet([${ys.map(y => sqlStr(dailyUrl(y))).join(', ')}], hive_partitioning = true))`;
+    })
+    .replace(/\bmonthly\s*\(\s*(\d{4})\s*(?:,\s*(\d{4})\s*)?\)/gi, (_, a, b) => {
+      const ys = yearsBetween(+a, +(b || a), monthlySet);
+      if (!ys.length) throw new Error(`No monthly files for ${a}${b ? ' to ' + b : ''}.`);
+      return `(SELECT * FROM read_parquet([${ys.map(y => sqlStr(monthlyUrl(y))).join(', ')}], hive_partitioning = true))`;
+    })
+    .replace(/\bstation\s*\(\s*'([^']+)'\s*\)/gi, (_, id) => {
+      const i = S.index.get(id.toUpperCase());
+      if (i == null) throw new Error(`Unknown station id ${id}`);
+      return `(SELECT ${DAILY_COLS.replace('year,', 'year(date) AS year,')} FROM read_parquet(${sqlStr(shardUrl(S.shard[i]))}) WHERE id = ${sqlStr(S.id[i])})`;
+    });
+}
+
+// =====================================================================================
+//  Stations in memory (typed arrays, ~130k rows)
+// =====================================================================================
+const S = { n: 0, index: new Map() };
+async function loadStations() {
+  await query(`CREATE OR REPLACE TABLE stations AS SELECT * FROM read_parquet(${sqlStr(BASE + 'stations.parquet')})`, { label: 'stations.parquet' });
+  await query(`CREATE OR REPLACE VIEW normals AS SELECT * FROM read_parquet(${sqlStr(BASE + 'normals.parquet')})`, { quiet: true });
+  const res = await query(`SELECT id, name, coalesce(state, '') AS state, cc, coalesce(country, cc) AS country, lat, lon,
+      coalesce(elev, 'NaN'::DOUBLE)::DOUBLE AS elev, year(first_date)::INTEGER AS fy, year(last_date)::INTEGER AS ly,
+      date_diff('day', DATE '1970-01-01', last_date)::INTEGER AS lastday,
+      n_days::INTEGER AS nd, (n_tmax + n_tmin)::INTEGER AS nt, n_prcp::INTEGER AS np, (n_snow + n_snwd)::INTEGER AS ns,
+      (n_awnd + n_wsf2 + n_wsf5)::INTEGER AS nw, shard::INTEGER AS shard, coalesce(hcn_crn, '') AS net, gsn
+    FROM stations ORDER BY id`, { quiet: true });
+  const col = n => res.getChild(n).toArray();
+  Object.assign(S, {
+    n: res.numRows, id: col('id'), name: col('name'), state: col('state'), cc: col('cc'), country: col('country'),
+    lat: Float64Array.from(col('lat')), lon: Float64Array.from(col('lon')), elev: Float64Array.from(col('elev')),
+    fy: Int32Array.from(col('fy')), ly: Int32Array.from(col('ly')), lastday: Int32Array.from(col('lastday')),
+    nd: Int32Array.from(col('nd')), nt: Int32Array.from(col('nt')), np: Int32Array.from(col('np')),
+    ns: Int32Array.from(col('ns')), nw: Int32Array.from(col('nw')), shard: Int32Array.from(col('shard')),
+    net: col('net'), gsn: Array.from(col('gsn')),
+  });
+  S.index = new Map(); for (let i = 0; i < S.n; i++) S.index.set(S.id[i], i);
+  S.visible = new Uint8Array(S.n).fill(1);
+  S.lower = Array.from(S.name, (nm, i) => fold(`${nm} ${S.id[i]} ${S.state[i]} ${S.country[i]}`));
+  S.maxLast = S.lastday.reduce((a, b) => Math.max(a, b), 0);
+}
+const yearsOfRecord = i => Math.max(1, S.ly[i] - S.fy[i] + 1);
+const placeOf = i => [S.state[i], S.cc[i] === 'US' ? '' : S.country[i]].filter(Boolean).join(', ') || S.country[i];
+
+// =====================================================================================
+//  Map: Leaflet basemap + one canvas for every station
+// =====================================================================================
+const map = L.map('mapEl', { zoomControl: true, worldCopyJump: true, preferCanvas: true }).setView([38, -96], 4);
+// CARTO Positron needs a free key (carto.com/basemaps/apikey). Without one, fall back to standard OSM tiles.
+L.tileLayer(CARTO_KEY
+  ? `https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png?key=${CARTO_KEY}`
+  : 'https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors' + (CARTO_KEY ? ' &copy; CARTO' : '') + ' · Data: NOAA GHCN Daily',
+  subdomains: 'abcd', maxZoom: CARTO_KEY ? 18 : 19,
+}).addTo(map);
+const overlay = L.layerGroup().addTo(map);   // storm track and similar vector overlays
+
+const canvas = $('#stationCanvas'), ctx = canvas.getContext('2d');
+let px = new Float32Array(0), py = new Float32Array(0);
+const proj = { z: null, wx: new Float64Array(0), wy: new Float64Array(0) };
+// mode: what drives color. 'base' uses the Stations tab; 'values' uses a Map(id index -> value)
+const view = { mode: 'base', values: null, color: null, size: null, label: null, fmt: null, selected: -1 };
+
+function resizeCanvas() {
+  const r = $('#map').getBoundingClientRect(), dpr = window.devicePixelRatio || 1;
+  canvas.width = r.width * dpr; canvas.height = r.height * dpr;
+  canvas.style.width = r.width + 'px'; canvas.style.height = r.height + 'px';
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  draw();
+}
+// Colors are bucketed so a frame is a few dozen fill() calls, not one per station.
+const NB = 40, SP_ON = 252, SP_OFF = 253, SP_GRAY = 254, HIDDEN = 255;
+const PAL = { seq: Array.from({ length: NB }, (_, k) => seqBlue(k / (NB - 1))), div: Array.from({ length: NB }, (_, k) => diverging(k / (NB - 1))) };
+const SPECIAL = { [SP_ON]: '#257de0', [SP_OFF]: '#b5b5b5', [SP_GRAY]: '#d6d6d6' };
+let cidx = null, cidxKey = null;
+function colorIndex() {
+  const key = view.mode === 'base' ? 'base:' + $('#colorBy').value : view.values;
+  if (cidx && cidxKey === key && cidx.length === S.n) return cidx;
+  cidx = new Uint8Array(S.n).fill(HIDDEN); cidxKey = key;
+  const q = t => Math.round(clamp(isFinite(t) ? t : 0, 0, 1) * (NB - 1));
+  if (view.mode === 'base') {
+    const by = $('#colorBy').value;
+    for (let i = 0; i < S.n; i++) {
+      cidx[i] = by === 'length' ? q(Math.sqrt(yearsOfRecord(i) / 150))
+        : by === 'status' ? (S.maxLast - S.lastday[i] <= 60 ? SP_ON : SP_OFF)
+        : by === 'first' ? q(1 - (S.fy[i] - 1850) / 175)
+        : isNaN(S.elev[i]) ? SP_GRAY : q(Math.sqrt(clamp(S.elev[i], 0, 4000) / 4000));
+    }
+  } else {
+    for (const [i, v] of view.values) { const t = view.tOf(v); cidx[i] = t < 0 ? SP_GRAY : q(t); }
+  }
+  return cidx;
+}
+const colorOf = b => b < NB ? (view.mode === 'values' && view.kind === 'div' ? PAL.div : PAL.seq)[b] : SPECIAL[b];
+function draw() {
+  if (!S.n) return;
+  const w = canvas.clientWidth, h = canvas.clientHeight, zf = map.getZoom();
+  ctx.clearRect(0, 0, w, h);
+  if (px.length !== S.n) { px = new Float32Array(S.n); py = new Float32Array(S.n); }
+  const baseR = zf <= 3 ? 1.6 : zf <= 5 ? 2.2 : zf <= 7 ? 3 : 4;
+  const vals = view.mode === 'values' ? view.values : null, ci = colorIndex();
+  // project every station once per zoom level; panning then only shifts by an offset
+  if (proj.z !== zf || proj.wx.length !== S.n) {
+    proj.wx = new Float64Array(S.n); proj.wy = new Float64Array(S.n); proj.z = zf;
+    for (let i = 0; i < S.n; i++) { const q = map.project([S.lat[i], S.lon[i]], zf); proj.wx[i] = q.x; proj.wy[i] = q.y; }
+  }
+  const ref = map.getCenter(), c0 = map.latLngToContainerPoint(ref), w0 = map.project(ref, zf);
+  const worldW = 256 * 2 ** zf, ox = c0.x - w0.x, oy = c0.y - w0.y;
+  const buckets = new Map(); let shown = 0;
+  for (let i = 0; i < S.n; i++) {
+    px[i] = -1e4;
+    const b = ci[i];
+    if (b === HIDDEN || (!vals && !S.visible[i])) continue;
+    let x = proj.wx[i] + ox; const y = proj.wy[i] + oy;
+    if (y < -10 || y > h + 10) continue;
+    if (x < -10) x += worldW * Math.ceil((-10 - x) / worldW); else if (x > w + 10) x -= worldW * Math.ceil((x - w - 10) / worldW);
+    if (x < -10 || x > w + 10) continue;
+    px[i] = x; py[i] = y; shown++;
+    let list = buckets.get(b); if (!list) buckets.set(b, list = []); list.push(i);
+  }
+  // paint order: specials first, then low to high (sequential) or center outwards (diverging)
+  const mid = (NB - 1) / 2, rank = b => b >= NB ? (b === SP_ON ? 1 : -1) : view.mode === 'values' && view.kind === 'div' ? Math.abs(b - mid) : b;
+  const keys = [...buckets.keys()].sort((a, b) => rank(a) - rank(b));
+  const outline = shown < 20000 && baseR >= 2.2;
+  ctx.lineWidth = 0.6; ctx.strokeStyle = 'rgba(25,25,25,.28)';
+  for (const b of keys) {
+    const list = buckets.get(b);
+    ctx.fillStyle = colorOf(b);
+    if (vals && view.size) {         // sized symbols (storm totals): few stations, draw one by one
+      for (const i of list) { const r = view.size(vals.get(i), baseR); ctx.beginPath(); ctx.arc(px[i], py[i], r, 0, 6.2832); ctx.fill(); ctx.stroke(); }
+      continue;
+    }
+    ctx.beginPath();
+    if (baseR < 2) { const d = baseR * 2; for (const i of list) ctx.rect(px[i] - baseR, py[i] - baseR, d, d); }
+    else for (const i of list) { ctx.moveTo(px[i] + baseR, py[i]); ctx.arc(px[i], py[i], baseR, 0, 6.2832); }
+    ctx.fill(); if (outline) ctx.stroke();
+  }
+  if (view.selected >= 0 && px[view.selected] > -1e4) {
+    const i = view.selected;
+    ctx.beginPath(); ctx.arc(px[i], py[i], baseR + 5, 0, 6.2832);
+    ctx.lineWidth = 2.5; ctx.strokeStyle = '#191919'; ctx.stroke();
+    ctx.lineWidth = 1.2; ctx.strokeStyle = '#fff'; ctx.stroke();
+  }
+}
+map.on('move zoom viewreset', draw);
+window.addEventListener('resize', resizeCanvas);
+
+function nearestStation(x, y, maxPx = 8) {
+  let best = -1, bd = maxPx * maxPx;
+  for (let i = 0; i < S.n; i++) {
+    const dx = px[i] - x; if (dx > maxPx || dx < -maxPx) continue;
+    const dy = py[i] - y, d = dx * dx + dy * dy;
+    if (d < bd) { bd = d; best = i; }
+  }
+  return best;
+}
+let hoverRaf = 0;
+map.on('mousemove', e => {
+  if (hoverRaf) return;
+  hoverRaf = requestAnimationFrame(() => {
+    hoverRaf = 0;
+    const i = nearestStation(e.containerPoint.x, e.containerPoint.y), tip = $('#tip');
+    $('#mapEl').style.cursor = i >= 0 ? 'pointer' : '';
+    if (i < 0) { tip.style.display = 'none'; return; }
+    let extra = `${S.fy[i]} to ${S.ly[i]}`;
+    if (view.mode === 'values' && view.values.has(i)) extra = view.fmt(view.values.get(i));
+    tip.innerHTML = `<b>${esc(S.name[i])}</b> <span style="opacity:.7">${esc(placeOf(i))}</span><br>${extra}`;
+    tip.style.display = 'block';
+    const W = $('#map').clientWidth;
+    tip.style.left = Math.min(e.containerPoint.x + 14, W - tip.offsetWidth - 8) + 'px';
+    tip.style.top = (e.containerPoint.y + 14) + 'px';
+  });
+});
+map.on('mouseout', () => { $('#tip').style.display = 'none'; });
+map.on('click', e => {
+  if (evDraw || evJustDrew) return;
+  const i = nearestStation(e.containerPoint.x, e.containerPoint.y);
+  if (i >= 0) openStation(i);
+});
+
+// ---------- legend
+function legendBase() {
+  const by = $('#colorBy').value;
+  const L = {
+    length: ['Years of record', BLUE, ['1', '40', '150']],
+    first: ['First year of data', [...BLUE].reverse(), ['1850', '1940', '2025']],
+    elev: ['Elevation', BLUE, ['0 m', '1000 m', '4000 m']],
+  }[by];
+  if (by === 'status') {
+    $('#legend').innerHTML = `<b>Station status</b><div style="margin-top:4px"><span class="sw" style="background:#257de0"></span>Reported in the last 60 days</div><div><span class="sw" style="background:#b5b5b5"></span>Historical</div>`;
+  } else {
+    $('#legend').innerHTML = `<b>${L[0]}</b><div class="bar" style="background:${gradientCss(L[1])}"></div><div class="ticks">${L[2].map(t => `<span>${t}</span>`).join('')}</div>`;
+  }
+}
+function legendScale(title, stops, ticks, note = '') {
+  $('#legend').innerHTML = `<b>${esc(title)}</b><div class="bar" style="background:${gradientCss(stops)}"></div><div class="ticks">${ticks.map(t => `<span>${esc(t)}</span>`).join('')}</div>${note ? `<div class="muted" style="margin-top:4px">${note}</div>` : ''}`;
+}
+function setBaseView() {
+  view.mode = 'base'; view.values = null; overlay.clearLayers(); legendBase(); draw();
+}
+// Show values on the map. vals: Map(stationIndex -> number)
+function setValueView(vals, { kind, title, fmt, unitFn = v => v, domain, sizeBy = false }) {
+  const arr = [...vals.values()].filter(v => v != null && isFinite(v));
+  let ticks, stops;
+  if (kind === 'div') {
+    let [lo, mid, hi] = domain || [quantile(arr, .02), null, quantile(arr, .98)];
+    if (lo == null) lo = quantile(arr, .02); if (hi == null) hi = quantile(arr, .98);
+    if (mid == null) mid = (lo + hi) / 2;
+    const half = Math.max(hi - mid, mid - lo) || 1;
+    view.tOf = v => 0.5 + (v - mid) / (2 * half);
+    stops = DIV; ticks = [mid - half, mid, mid + half].map(v => unitFn(v));
+  } else {
+    const hi = (domain && domain[1]) || quantile(arr, .98) || 1;
+    view.tOf = v => v <= 0 ? -1 : 0.08 + 0.92 * Math.sqrt(v / hi);
+    stops = BLUE; ticks = [0, hi / 4, hi].map(v => unitFn(v));
+  }
+  view.mode = 'values'; view.values = vals; view.kind = kind; view.fmt = fmt;
+  const q98 = quantile(arr, .98) || 1;
+  view.size = sizeBy ? ((v, r) => clamp(r + Math.sqrt(Math.max(0, v) / q98) * 7, r, r + 9)) : null;
+  legendScale(title, stops, ticks.map(t => (Math.abs(t) >= 10 ? t.toFixed(0) : t.toFixed(1))),
+    kind === 'seq' ? '<span class="sw" style="background:#d6d6d6"></span>zero' : '');
+  draw();
+}
+
+// =====================================================================================
+//  Stations tab: search + filters
+// =====================================================================================
+function applyFilters() {
+  const from = +$('#fFrom').value || 0, to = +$('#fTo').value || 9999;
+  const minY = +$('#fYears').value, cc = $('#fCountry').value, netF = $('#fNet').value;
+  const need = Object.fromEntries($$('[data-el]').map(c => [c.dataset.el, c.checked]));
+  let n = 0;
+  for (let i = 0; i < S.n; i++) {
+    let ok = S.ly[i] >= from && S.fy[i] <= to && yearsOfRecord(i) >= minY;
+    if (ok && cc) ok = S.cc[i] === cc;
+    if (ok && netF) ok = netF === 'GSN' ? S.gsn[i] : netF === 'W' ? S.id[i][2] === 'W' : S.net[i] === netF;
+    if (ok && need.t) ok = S.nt[i] > 0;
+    if (ok && need.p) ok = S.np[i] > 0;
+    if (ok && need.s) ok = S.ns[i] > 0;
+    if (ok && need.w) ok = S.nw[i] > 0;
+    S.visible[i] = ok ? 1 : 0; n += ok;
+  }
+  $('#fYearsV').textContent = minY ? `${minY}+ yrs` : 'any';
+  $('#filterCount').textContent = `${fmtInt(n)} of ${fmtInt(S.n)} stations shown`;
+  if (view.mode === 'base') { legendBase(); draw(); }
+}
+function initStationsTab() {
+  const y0 = M.years[0].year, y1 = M.years.at(-1).year;
+  $('#fFrom').value = y0; $('#fTo').value = y1;
+  const countries = new Map();
+  for (let i = 0; i < S.n; i++) countries.set(S.cc[i], (countries.get(S.cc[i]) || 0) + 1);
+  const names = new Map(); for (let i = 0; i < S.n; i++) names.set(S.cc[i], S.country[i]);
+  $('#fCountry').innerHTML += [...countries.keys()].sort((a, b) => names.get(a).localeCompare(names.get(b)))
+    .map(c => `<option value="${c}">${esc(names.get(c))} (${fmtInt(countries.get(c))})</option>`).join('');
+  ['#fFrom', '#fTo', '#fYears', '#fCountry', '#fNet'].forEach(s => $(s).addEventListener('input', applyFilters));
+  $$('[data-el]').forEach(c => c.addEventListener('change', applyFilters));
+  $('#colorBy').addEventListener('change', () => { if (view.mode === 'base') { legendBase(); draw(); } });
+  $('#search').addEventListener('input', () => {
+    const q = fold($('#search').value.trim()), box = $('#searchResults');
+    if (q.length < 2) { box.style.display = 'none'; return; }
+    const terms = q.split(/\s+/), hits = [];
+    for (let i = 0; i < S.n && hits.length < 400; i++) if (terms.every(t => S.lower[i].includes(t))) hits.push(i);
+    hits.sort((a, b) => S.nd[b] - S.nd[a]);
+    box.innerHTML = hits.slice(0, 60).map(i => `<div data-i="${i}"><b>${esc(S.name[i])}</b> <span class="muted small">${esc(placeOf(i))} · ${S.fy[i]} to ${S.ly[i]} · ${S.id[i]}</span></div>`).join('')
+      || '<div class="muted">No match</div>';
+    box.style.display = 'block';
+  });
+  $('#searchResults').addEventListener('click', e => { const d = e.target.closest('[data-i]'); if (d) { openStation(+d.dataset.i, { fly: true }); } });
+  const gb = M.total_bytes / 1e9;
+  $('#aboutData').innerHTML = `
+    <div class="kv">
+      <span class="k">Stations</span><span>${fmtInt(M.stations)}</span>
+      <span class="k">Station-days</span><span>${fmtInt(M.daily_rows)}</span>
+      <span class="k">Years</span><span>${y0} to ${y1} (${M.years.length} files)</span>
+      <span class="k">Shards</span><span>${M.shards.length} station-ordered files</span>
+      <span class="k">Size</span><span>${gb.toFixed(gb < 10 ? 2 : 1)} GB of Parquet</span>
+      <span class="k">Build</span><span>${esc(M.version)}, ${esc(M.built.slice(0, 10))}</span>
+    </div>
+    <p>Source: <a href="https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily" target="_blank" rel="noopener">NOAA GHCN Daily</a>. Values that failed NOAA quality control are removed. Readings are not homogenized, so station moves and instrument changes can show up as steps.</p>`;
+  applyFilters();
+}
+
+// =====================================================================================
+//  Charts (hand-rolled SVG, one y axis each, hover on every chart)
+// =====================================================================================
+const SVGNS = 'http://www.w3.org/2000/svg';
+function el(tag, attrs = {}, parent) {
+  const e = document.createElementNS(SVGNS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (parent) parent.appendChild(e); return e;
+}
+function niceTicks(lo, hi, n = 5) {
+  if (!(hi > lo)) { hi = lo + 1; }
+  const step0 = (hi - lo) / n, mag = 10 ** Math.floor(Math.log10(step0)), r = step0 / mag;
+  const step = (r >= 5 ? 10 : r >= 2 ? 5 : r >= 1 ? 2 : 1) * mag;
+  const out = []; for (let v = Math.ceil(lo / step) * step; v <= hi + 1e-9; v += step) out.push(+v.toFixed(10));
+  return out;
+}
+// opts: { title, caption, legend:[[label,color,dash]], x:[lo,hi], y:[lo,hi], xTicks:[[v,label]], yFmt, h,
+//         draw(g, sx, sy), hover(xValue) -> {x, html} }
+function makeChart(host, o) {
+  const W = 560, H = o.h || 190, m = { l: 42, r: 10, t: 8, b: 22 };
+  const wrap = document.createElement('div'); wrap.className = 'chart';
+  wrap.innerHTML = `<h4>${o.title}</h4>${o.caption ? `<div class="cap">${o.caption}</div>` : ''}` +
+    (o.legend ? `<div class="lg">${o.legend.map(([l, c, d]) => `<span><i style="background:${d ? 'repeating-linear-gradient(90deg,' + c + ' 0 4px,transparent 4px 7px)' : c}"></i>${l}</span>`).join('')}</div>` : '');
+  host.appendChild(wrap);
+  const svg = el('svg', { viewBox: `0 0 ${W} ${H}` }, wrap);
+  const [x0, x1] = o.x; let [y0, y1] = o.y;
+  const yt = niceTicks(y0, y1, 4); y0 = Math.min(y0, yt[0]); y1 = Math.max(y1, yt.at(-1));
+  const sx = v => m.l + (v - x0) / (x1 - x0 || 1) * (W - m.l - m.r);
+  const sy = v => H - m.b - (v - y0) / (y1 - y0 || 1) * (H - m.t - m.b);
+  const g = el('g', {}, svg);
+  for (const t of yt) {
+    el('line', { x1: m.l, x2: W - m.r, y1: sy(t), y2: sy(t), stroke: '#e7e7e7', 'stroke-width': 1 }, g);
+    el('text', { x: m.l - 6, y: sy(t) + 3.5, 'text-anchor': 'end' }, g).textContent = o.yFmt ? o.yFmt(t) : t;
+  }
+  el('line', { x1: m.l, x2: W - m.r, y1: H - m.b, y2: H - m.b, stroke: '#c2c2c2' }, g);
+  for (const [v, lab] of o.xTicks || []) el('text', { x: sx(v), y: H - 6, 'text-anchor': 'middle' }, g).textContent = lab;
+  const plot = el('g', {}, svg);
+  o.draw(plot, sx, sy, { y0, y1, W, H, m });
+  if (o.hover) {
+    const cross = el('line', { y1: m.t, y2: H - m.b, stroke: '#191919', 'stroke-width': 1, opacity: 0 }, svg);
+    const hit = el('rect', { x: m.l, y: 0, width: W - m.l - m.r, height: H, fill: 'transparent' }, svg);
+    const tip = document.createElement('div'); tip.className = 'ctip'; wrap.appendChild(tip);
+    hit.addEventListener('mousemove', e => {
+      const r = svg.getBoundingClientRect(), xv = x0 + ((e.clientX - r.left) / r.width * W - m.l) / (W - m.l - m.r) * (x1 - x0);
+      const h = o.hover(xv); if (!h) { tip.style.display = 'none'; cross.setAttribute('opacity', 0); return; }
+      const cx = sx(h.x); cross.setAttribute('x1', cx); cross.setAttribute('x2', cx); cross.setAttribute('opacity', .35);
+      tip.innerHTML = h.html; tip.style.display = 'block';
+      const wr = wrap.getBoundingClientRect(), px = cx / W * r.width + (r.left - wr.left);
+      tip.style.left = (px + tip.offsetWidth + 16 > wr.width ? px - tip.offsetWidth - 10 : px + 10) + 'px';
+      tip.style.top = (r.top - wr.top + 8) + 'px';
+    });
+    hit.addEventListener('mouseleave', () => { tip.style.display = 'none'; cross.setAttribute('opacity', 0); });
+  }
+  return { svg, sx, sy };
+}
+const pathOf = (pts, sx, sy) => { let d = '', pen = false; for (const [x, y] of pts) { if (y == null || isNaN(y)) { pen = false; continue; } d += (pen ? 'L' : 'M') + sx(x).toFixed(1) + ',' + sy(y).toFixed(1); pen = true; } return d; };
+const tipRow = (label, value, color) => `<div class="r"><span>${color ? `<i style="background:${color}"></i>` : ''}${label}</span><b>${value}</b></div>`;
+function linreg(xs, ys) {
+  const n = xs.length; if (n < 10) return null;
+  let sx = 0, sy = 0, sxx = 0, sxy = 0;
+  for (let i = 0; i < n; i++) { sx += xs[i]; sy += ys[i]; sxx += xs[i] * xs[i]; sxy += xs[i] * ys[i]; }
+  const b = (n * sxy - sx * sy) / (n * sxx - sx * sx), a = (sy - b * sx) / n;
+  return { a, b };
+}
+const MONTH_DOY = [1, 32, 60, 91, 121, 152, 182, 213, 244, 274, 305, 335];
+
+// =====================================================================================
+//  Station drawer
+// =====================================================================================
+let cur = null; // { i, years, doy, base, year, window }
+// center the station in the part of the map the drawer does not cover
+function flyToStation(i, z) {
+  const dw = Math.min(600, $('#map').clientWidth) / 2;
+  const target = map.unproject(map.project([S.lat[i], S.lon[i]], z).add([$('#map').clientWidth > 900 ? dw : 0, 0]), z);
+  map.flyTo(target, z, { duration: .6 });
+}
+async function openStation(i, { fly = false, year = null, window: win = null } = {}) {
+  view.selected = i; draw();
+  if (fly) flyToStation(i, Math.max(map.getZoom(), 8));
+  $('#searchResults').style.display = 'none';
+  const shard = S.shard[i];
+  $('#drawer').classList.add('open');
+  $('#drawerHd').innerHTML = `
+    <h2>${esc(S.name[i])}${S.net[i] ? `<span class="badge">${S.net[i]}</span>` : ''}${S.gsn[i] ? '<span class="badge">GSN</span>' : ''}</h2>
+    <div class="sub">${esc(placeOf(i))} · ${S.lat[i].toFixed(3)}, ${S.lon[i].toFixed(3)}${isNaN(S.elev[i]) ? '' : ` · ${fmtInt(S.elev[i])} m`} · <span class="mono">${S.id[i]}</span></div>
+    <div class="acts">
+      <span class="small muted">Year</span><select id="yearSel"></select>
+      <button class="iconbtn" id="stZoom">Zoom to</button>
+      <button class="iconbtn" id="stSqlBtn">Open in SQL</button>
+      ${HURRICANE_URL ? `<a class="iconbtn" style="text-decoration:none" target="_blank" rel="noopener" href="${HURRICANE_URL.replace(/#.*$/, '')}#near=${S.lat[i].toFixed(2)},${S.lon[i].toFixed(2)},200">Storms nearby</a>` : ''}
+    </div>`;
+  $('#drawerBd').innerHTML = `<p class="muted small" style="margin-top:14px"><span class="spinner"></span> Reading shard ${shard}, only the row groups that hold this station…</p>`;
+  $('#stZoom').onclick = () => flyToStation(i, 10);
+  $('#stSqlBtn').onclick = () => {
+    setTab('sql');
+    $('#sqlText').value = `-- ${S.name[i]}: annual summary\nSELECT year,\n  round(avg(tmax), 2) AS avg_high,\n  round(avg(tmin), 2) AS avg_low,\n  round(sum(prcp), 1) AS precip_mm,\n  count(*) FILTER (tmax >= 32.2) AS days_90f\nFROM station('${S.id[i]}')\nGROUP BY year\nORDER BY year;`;
+    runSql();
+  };
+  setHash({ station: S.id[i], year: year || '' });
+  try {
+    await query(`CREATE OR REPLACE TEMP TABLE st AS
+      SELECT date, year(date)::INTEGER AS y, dayofyear(date)::INTEGER AS doy, tmax, tmin, tavg, prcp, snow, snwd, awnd, wsf2, wsf5
+      FROM read_parquet(${sqlStr(shardUrl(shard))}) WHERE id = ${sqlStr(S.id[i])}`, { label: `station ${S.id[i]}` });
+    const stationStat = lastStat;
+    const years = await rowsOf(`SELECT y, avg(tmax) / 10 AS tx, avg(tmin) / 10 AS tn, count(tmax) AS cx, count(tmin) AS cn,
+        sum(prcp) / 10 AS p, count(prcp) AS cp, sum(snow)::DOUBLE AS sn, count(snow) AS cs, count(*) AS n FROM st GROUP BY y ORDER BY y`, { quiet: true });
+    const goodBase = years.filter(r => r.y >= 1991 && r.y <= 2020 && (r.cx > 300 || r.cp > 300)).length >= 20;
+    const base = goodBase ? [1991, 2020] : [years[0]?.y, years.at(-1)?.y];
+    const doy = await rowsOf(`SELECT doy, max(tmax) / 10 AS rx, arg_max(y, tmax) AS rxy, min(tmin) / 10 AS rn, arg_min(y, tmin) AS rny,
+        avg(tmax) FILTER (y BETWEEN ${base[0]} AND ${base[1]}) / 10 AS nx, avg(tmin) FILTER (y BETWEEN ${base[0]} AND ${base[1]}) / 10 AS nn,
+        avg(coalesce(prcp, 0)) FILTER (y BETWEEN ${base[0]} AND ${base[1]} AND prcp IS NOT NULL) / 10 AS np
+      FROM st GROUP BY doy ORDER BY doy`, { quiet: true });
+    const rec = (await rowsOf(`SELECT max(tmax) / 10 AS rx, strftime(arg_max(date, tmax), '%Y-%m-%d') AS rxd,
+        min(tmin) / 10 AS rn, strftime(arg_min(date, tmin), '%Y-%m-%d') AS rnd,
+        max(prcp) / 10 AS rp, strftime(arg_max(date, prcp), '%Y-%m-%d') AS rpd,
+        max(snow) AS rs, strftime(arg_max(date, snow), '%Y-%m-%d') AS rsd,
+        nullif(max(greatest(coalesce(wsf5, 0), coalesce(wsf2, 0))), 0) / 10 AS rg,
+        strftime(arg_max(date, greatest(coalesce(wsf5, 0), coalesce(wsf2, 0))), '%Y-%m-%d') AS rgd,
+        count(*) AS n FROM st`, { quiet: true }))[0];
+    const clim = await rowsOf(`WITH ym AS (SELECT y, month(date) AS m, avg(tmax) AS tx, avg(tmin) AS tn, count(tmax) AS cx, count(tmin) AS cn,
+          sum(prcp) AS p, count(prcp) AS cp FROM st WHERE y BETWEEN ${base[0]} AND ${base[1]} GROUP BY 1, 2)
+        SELECT m, avg(tx) FILTER (cx >= 20) / 10 AS tx, avg(tn) FILTER (cn >= 20) / 10 AS tn, avg(p) FILTER (cp >= 25) / 10 AS p
+        FROM ym GROUP BY m ORDER BY m`, { quiet: true });
+    // days that set a monthly or all time record when they happened (at least 10 years of data before them)
+    const recRows = await rowsOf(`WITH w AS (
+        SELECT date, y, doy, month(date) AS m, tmax, tmin, prcp, snow,
+          max(tmax) OVER pm AS m_tx, arg_max(date, tmax) OVER pm AS m_txd, max(tmax) OVER pa AS a_tx, arg_max(date, tmax) OVER pa AS a_txd,
+          min(tmin) OVER pm AS m_tn, arg_min(date, tmin) OVER pm AS m_tnd, min(tmin) OVER pa AS a_tn, arg_min(date, tmin) OVER pa AS a_tnd,
+          max(prcp) OVER pm AS m_px, arg_max(date, prcp) OVER pm AS m_pxd, max(prcp) OVER pa AS a_px, arg_max(date, prcp) OVER pa AS a_pxd,
+          max(snow) OVER pm AS m_sx, arg_max(date, snow) OVER pm AS m_sxd, max(snow) OVER pa AS a_sx, arg_max(date, snow) OVER pa AS a_sxd,
+          min(date) OVER (PARTITION BY month(date)) AS f_m, min(date) OVER () AS f_a
+        FROM st
+        WINDOW pm AS (PARTITION BY month(date) ORDER BY date ROWS BETWEEN UNBOUNDED PRECEDING AND 1 PRECEDING),
+               pa AS (ORDER BY date ROWS BETWEEN UNBOUNDED PRECEDING AND 1 PRECEDING))
+      SELECT strftime(date, '%Y-%m-%d') AS ds, y, doy, m, tmax, tmin, prcp, snow, date >= f_a + INTERVAL 10 YEAR AS oka,
+        m_tx, a_tx, m_tn, a_tn, m_px, a_px, m_sx, a_sx,
+        strftime(m_txd, '%Y-%m-%d') AS m_txd, strftime(a_txd, '%Y-%m-%d') AS a_txd, strftime(m_tnd, '%Y-%m-%d') AS m_tnd, strftime(a_tnd, '%Y-%m-%d') AS a_tnd,
+        strftime(m_pxd, '%Y-%m-%d') AS m_pxd, strftime(a_pxd, '%Y-%m-%d') AS a_pxd, strftime(m_sxd, '%Y-%m-%d') AS m_sxd, strftime(a_sxd, '%Y-%m-%d') AS a_sxd
+      FROM w WHERE date >= f_m + INTERVAL 10 YEAR
+        AND (tmax > m_tx OR tmin < m_tn OR (prcp > 0 AND prcp > m_px) OR (snow > 0 AND snow > m_sx))
+      ORDER BY date`, { quiet: true });
+    const recDays = [];
+    for (const r of recRows) for (const [el, k, sc, hi] of [['tmax', 'tx', 10, true], ['tmin', 'tn', 10, false], ['prcp', 'px', 10, true], ['snow', 'sx', 1, true]]) {
+      const v = r[el], m = r['m_' + k], a = r['a_' + k]; if (v == null || m == null) continue;
+      const better = (x, y) => hi ? x > y : x < y;
+      if (!better(v, m) || (hi && v <= 0)) continue;
+      const all = r.oka && a != null && better(v, a);
+      recDays.push({ ds: r.ds, y: r.y, doy: r.doy, m: r.m, el, scope: all ? 'all' : 'month', v: v / sc, prev: (all ? a : m) / sc, prevd: all ? r['a_' + k + 'd'] : r['m_' + k + 'd'] });
+    }
+    const recByYear = new Map(); for (const r of recDays) recByYear.set(r.y, (recByYear.get(r.y) || 0) + 1);
+    $('#netstat').innerHTML = stationStat;
+    // smooth normals with a 15 day circular window
+    const nd = 366, sm = (key) => {
+      const raw = new Array(nd + 1).fill(null); doy.forEach(r => raw[r.doy] = r[key]);
+      return raw.map((_, d) => { if (!d) return null; let s = 0, c = 0; for (let k = -7; k <= 7; k++) { const v = raw[((d - 1 + k + nd) % nd) + 1]; if (v != null) { s += v; c++; } } return c ? s / c : null; });
+    };
+    cur = { i, years, doy, rec, clim, base, nx: sm('nx'), nn: sm('nn'), np: sm('np'), window: win, recDays, recByYear };
+    const ys = years.filter(r => r.n > 0).map(r => r.y);
+    const full = years.filter(r => r.cx > 330 || r.cp > 330).map(r => r.y);
+    const pick = year && ys.includes(year) ? year : (full.at(-1) || ys.at(-1));
+    $('#yearSel').innerHTML = ys.slice().reverse().map(y => `<option value="${y}"${y === pick ? ' selected' : ''}>${y}${recByYear.get(y) ? ` · ${recByYear.get(y)} record${recByYear.get(y) > 1 ? 's' : ''}` : ''}</option>`).join('');
+    $('#yearSel').onchange = () => { cur.window = null; renderStation(+$('#yearSel').value); setHash({ station: S.id[i], year: $('#yearSel').value }); };
+    renderStation(pick);
+  } catch (e) {
+    $('#drawerBd').innerHTML = `<div class="err">${esc(e.message || e)}</div>`;
+  }
+}
+$('#drawerClose').onclick = () => { $('#drawer').classList.remove('open'); view.selected = -1; draw(); setHash({ station: '', year: '' }); };
+
+async function renderStation(year) {
+  if (!cur) return;
+  const { i, years, rec, clim, base } = cur, bd = $('#drawerBd');
+  const day = await rowsOf(`SELECT doy, strftime(date, '%Y-%m-%d') AS ds, tmax / 10 AS tx, tmin / 10 AS tn, prcp / 10 AS p, snow, snwd,
+      nullif(greatest(coalesce(wsf5, 0), coalesce(wsf2, 0)), 0) / 10 AS g FROM st WHERE y = ${year} ORDER BY date`, { quiet: true });
+  const baseLabel = base[0] === 1991 && base[1] === 2020 ? '1991 to 2020' : `${base[0]} to ${base[1]} (full record)`;
+  const yrRecs = cur.recDays.filter(r => r.y === year), recOn = new Map();
+  for (const r of yrRecs) { if (!recOn.has(r.ds)) recOn.set(r.ds, []); recOn.get(r.ds).push(r); }
+  const recName = r => ({ tmax: r.scope === 'all' ? 'Hottest day on record' : `Hottest ${MONTHS[r.m - 1]} day`, tmin: r.scope === 'all' ? 'Coldest night on record' : `Coldest ${MONTHS[r.m - 1]} night`,
+    prcp: r.scope === 'all' ? 'Wettest day on record' : `Wettest ${MONTHS[r.m - 1]} day`, snow: r.scope === 'all' ? 'Biggest snowfall on record' : `Biggest ${MONTHS[r.m - 1]} snowfall` })[r.el];
+  const recFmt = r => ({ tmax: fT, tmin: fT, prcp: fP, snow: fS })[r.el];
+  bd.innerHTML = '';
+  const tiles = document.createElement('div'); tiles.className = 'tiles';
+  const tile = (k, v, d) => v === '·' ? '' : `<div class="tile"><div class="k">${k}</div><div class="v">${v}</div><div class="d">${d || '&nbsp;'}</div></div>`;
+  tiles.innerHTML =
+    tile('Record', `${years.at(-1).y - years[0].y + 1} yrs`, `${fmtInt(rec.n)} days, ${years[0].y} to ${years.at(-1).y}`) +
+    tile('Record high', fT(rec.rx), fmtDate(rec.rxd)) +
+    tile('Record low', fT(rec.rn), fmtDate(rec.rnd)) +
+    tile('Wettest day', fP(rec.rp), fmtDate(rec.rpd)) +
+    tile('Biggest snowfall', rec.rs ? fS(rec.rs) : '·', fmtDate(rec.rsd)) +
+    tile('Peak gust', rec.rg ? fW(rec.rg) : '·', fmtDate(rec.rgd)) +
+    tile(`Records set in ${year}`, String(yrRecs.length), yrRecs.length ? `${yrRecs.filter(r => r.scope === 'all').length} all time, ${yrRecs.filter(r => r.scope === 'month').length} monthly` : 'monthly or all time');
+  bd.appendChild(tiles);
+
+  // ---- year in temperature
+  const hasT = day.some(r => r.tx != null || r.tn != null);
+  const doyMap = new Map(cur.doy.map(r => [r.doy, r]));
+  const win = cur.window;
+  const inWin = ds => win && ds >= win[0] && ds <= win[1];
+  if (hasT) {
+    const vals = [];
+    day.forEach(r => { vals.push(r.tx, r.tn); const d = doyMap.get(r.doy); if (d) vals.push(d.rx, d.rn); });
+    const fin = vals.filter(v => v != null).map(U.t);
+    makeChart(bd, {
+      title: `${year} day by day`, caption: `Daily high and low, against the ${baseLabel} normal range and the all time record for each date.${yrRecs.some(r => r.el === 'tmax' || r.el === 'tmin') ? ' Rings mark days that set a monthly record at the time, diamonds an all time record.' : ''}`,
+      legend: [['Daily range', '#3d3d3d'], ['Normal range', '#c9dcf3'], ['Record range', '#ececec'], ['New record', '#ec4647']],
+      x: [1, 366], y: [Math.min(...fin), Math.max(...fin)], h: 220, yFmt: v => v + '°',
+      xTicks: MONTH_DOY.map((d, k) => [d + 15, MONTHS[k]]),
+      draw(g, sx, sy, dims) {
+        const rx = [], rn = [], nx = [], nn = [];
+        for (let d = 1; d <= 366; d++) { const r = doyMap.get(d); if (r) { rx.push([d, U.t(r.rx)]); rn.push([d, U.t(r.rn)]); } nx.push([d, U.t(cur.nx[d])]); nn.push([d, U.t(cur.nn[d])]); }
+        const band = (top, bot) => { const t = top.filter(p => p[1] != null), b = bot.filter(p => p[1] != null).reverse(); return t.length && b.length ? 'M' + t.map(p => sx(p[0]).toFixed(1) + ',' + sy(p[1]).toFixed(1)).join('L') + 'L' + b.map(p => sx(p[0]).toFixed(1) + ',' + sy(p[1]).toFixed(1)).join('L') + 'Z' : ''; };
+        el('path', { d: band(rx, rn), fill: '#ececec' }, g);
+        el('path', { d: band(nx, nn), fill: '#c9dcf3' }, g);
+        if (win) {
+          const a = day.find(r => r.ds >= win[0]), b = [...day].reverse().find(r => r.ds <= win[1]);
+          if (a && b) el('rect', { x: sx(a.doy) - 2, y: dims.m.t, width: Math.max(4, sx(b.doy) - sx(a.doy) + 4), height: dims.H - dims.m.t - dims.m.b, fill: '#f47230', opacity: .14 }, g);
+        }
+        for (const r of day) {
+          if (r.tx == null || r.tn == null) continue;
+          el('line', { x1: sx(r.doy), x2: sx(r.doy), y1: sy(U.t(r.tx)), y2: sy(U.t(r.tn)), stroke: '#3d3d3d', 'stroke-width': 1.3, 'stroke-linecap': 'round' }, g);
+        }
+        for (const r of day) {
+          const d = doyMap.get(r.doy); if (!d) continue;
+          if (r.tx != null && r.tx >= d.rx && d.rxy === year) el('circle', { cx: sx(r.doy), cy: sy(U.t(r.tx)) - 4, r: 2.6, fill: '#ec4647' }, g);
+          if (r.tn != null && r.tn <= d.rn && d.rny === year) el('circle', { cx: sx(r.doy), cy: sy(U.t(r.tn)) + 4, r: 2.6, fill: '#257de0' }, g);
+        }
+        for (const r of yrRecs) {
+          if (r.el !== 'tmax' && r.el !== 'tmin') continue;
+          const c = r.el === 'tmax' ? '#ec4647' : '#257de0', x = sx(r.doy), y = sy(U.t(r.v)) + (r.el === 'tmax' ? -11 : 11);
+          if (r.scope === 'all') el('path', { d: `M${x},${y - 5.5}L${x + 5.5},${y}L${x},${y + 5.5}L${x - 5.5},${y}Z`, fill: c, stroke: '#fff', 'stroke-width': 1.5 }, g);
+          else el('circle', { cx: x, cy: y, r: 4, fill: '#fff', stroke: c, 'stroke-width': 2 }, g);
+        }
+      },
+      hover(x) {
+        const r = day.reduce((b, r) => Math.abs(r.doy - x) < Math.abs(b.doy - x) ? r : b, day[0]); if (!r) return null;
+        const d = doyMap.get(r.doy) || {};
+        return { x: r.doy, html: `<b>${fmtDate(r.ds)}</b>${inWin(r.ds) ? ' · storm window' : ''}` +
+          tipRow('High', fT(r.tx), '#ec4647') + tipRow('Low', fT(r.tn), '#257de0') +
+          tipRow('Normal', `${fT(cur.nx[r.doy], 0)} / ${fT(cur.nn[r.doy], 0)}`) +
+          tipRow('Record high', `${fT(d.rx)} (${d.rxy ?? ''})`) + tipRow('Record low', `${fT(d.rn)} (${d.rny ?? ''})`) +
+          (r.p != null ? tipRow('Precip', fP(r.p), '#00b894') : '') +
+          (recOn.get(r.ds) || []).map(x => tipRow('★ ' + recName(x), recFmt(x)(x.v))).join('') };
+      },
+    });
+  }
+  // ---- precipitation through the year
+  if (day.some(r => r.p != null)) {
+    let c = 0, cn = 0; const acc = [], nacc = [];
+    for (let d = 1; d <= 366; d++) { cn += cur.np[d] || 0; nacc.push([d, U.p(cn)]); }
+    for (const r of day) { c += r.p || 0; acc.push([r.doy, U.p(c), r]); }
+    const maxDay = Math.max(...day.map(r => r.p || 0));
+    makeChart(bd, {
+      title: `${year} precipitation`, caption: `Running total through the year, with daily amounts as bars. Normal from ${baseLabel}.`,
+      legend: [[`${year} total`, '#00b894'], ['Normal', '#8a8a8a', true], ['Daily', '#5fd3b7']],
+      x: [1, 366], y: [0, Math.max(acc.at(-1)?.[1] || 0, nacc.at(-1)[1], U.p(maxDay)) * 1.04], h: 170,
+      yFmt: v => v + (UNITS === 'us' ? '″' : ''), xTicks: MONTH_DOY.map((d, k) => [d + 15, MONTHS[k]]),
+      draw(g, sx, sy) {
+        for (const r of day) if (r.p > 0) el('line', { x1: sx(r.doy), x2: sx(r.doy), y1: sy(0), y2: sy(U.p(r.p)), stroke: inWin(r.ds) ? '#f47230' : '#5fd3b7', 'stroke-width': 2 }, g);
+        el('path', { d: pathOf(nacc, sx, sy), fill: 'none', stroke: '#8a8a8a', 'stroke-width': 1.5, 'stroke-dasharray': '4 3' }, g);
+        el('path', { d: pathOf(acc, sx, sy), fill: 'none', stroke: '#00b894', 'stroke-width': 2 }, g);
+        for (const r of yrRecs) if (r.el === 'prcp') {
+          const x = sx(r.doy), y = sy(U.p(r.v)) - 8;
+          if (r.scope === 'all') el('path', { d: `M${x},${y - 5.5}L${x + 5.5},${y}L${x},${y + 5.5}L${x - 5.5},${y}Z`, fill: '#007a62', stroke: '#fff', 'stroke-width': 1.5 }, g);
+          else el('circle', { cx: x, cy: y, r: 4, fill: '#fff', stroke: '#007a62', 'stroke-width': 2 }, g);
+        }
+      },
+      hover(x) {
+        const a = acc.reduce((b, p) => Math.abs(p[0] - x) < Math.abs(b[0] - x) ? p : b, acc[0]); if (!a) return null;
+        const r = a[2];
+        return { x: r.doy, html: `<b>${fmtDate(r.ds)}</b>` + tipRow('Day', fP(r.p), '#5fd3b7') + tipRow('Year to date', fP(UNITS === 'us' ? a[1] * 25.4 : a[1]), '#00b894') +
+          tipRow('Normal to date', fP(UNITS === 'us' ? nacc[r.doy - 1][1] * 25.4 : nacc[r.doy - 1][1])) + (r.snow ? tipRow('Snow', fS(r.snow), '#6a4ce2') : '') + (r.g ? tipRow('Gust', fW(r.g), '#f47230') : '') +
+          (recOn.get(r.ds) || []).filter(x => x.el === 'prcp' || x.el === 'snow').map(x => tipRow('★ ' + recName(x), recFmt(x)(x.v))).join('') };
+      },
+    });
+  }
+  // ---- records set this year
+  {
+    const box = document.createElement('div'); box.className = 'chart';
+    const busiest = [...cur.recByYear].sort((a, b) => b[1] - a[1]).slice(0, 5).filter(x => x[0] !== year);
+    box.innerHTML = `<h4>Records set in ${year}</h4><div class="cap">Days that beat the station's hottest, coldest, wettest or snowiest day for that calendar month, or for its whole record, at the time they happened. Later years may have broken them since.</div>` +
+      (yrRecs.length ? `<div class="tablewrap" style="max-height:260px;margin-top:4px"><table class="grid"><thead><tr><th>Date</th><th>Record</th><th class="n">Value</th><th class="n">Previous</th></tr></thead><tbody>` +
+        yrRecs.map(r => `<tr><td>${fmtShortDay(r.ds)}</td><td style="${r.scope === 'all' ? 'font-weight:650;' : ''}color:${{ tmax: '#c33', tmin: '#1757ac', prcp: '#007a62', snow: '#6a4ce2' }[r.el]}">${recName(r)}</td><td class="n">${recFmt(r)(r.v)}</td><td class="n muted">${recFmt(r)(r.prev)} · ${fmtDate(r.prevd)}</td></tr>`).join('') +
+        '</tbody></table></div>' : `<p class="small muted" style="margin:4px 0">None in ${year}.</p>`) +
+      (busiest.length ? `<p class="small muted" style="margin:6px 0 0">Most records: ${busiest.map(([y, n]) => `<a href="#" data-recyear="${y}">${y}</a> (${n})`).join(', ')}</p>` : '');
+    bd.appendChild(box);
+    box.querySelectorAll('[data-recyear]').forEach(a => a.onclick = e => { e.preventDefault(); $('#yearSel').value = a.dataset.recyear; $('#yearSel').onchange(); });
+  }
+  // ---- long term temperature
+  const ty = years.filter(r => r.cx > 330 && r.cn > 330);
+  if (ty.length >= 5) {
+    const tx = linreg(ty.map(r => r.y), ty.map(r => r.tx)), tn = linreg(ty.map(r => r.y), ty.map(r => r.tn));
+    const slope = t => t ? `${(U.dt(t.b * 10) > 0 ? '+' : '') + U.dt(t.b * 10).toFixed(2)}°/decade` : 'too few years';
+    const all = ty.flatMap(r => [U.t(r.tx), U.t(r.tn)]);
+    const yx = [years[0].y, years.at(-1).y];
+    makeChart(bd, {
+      title: 'Annual mean high and low', caption: `Years with at least 330 days of readings (${ty.length} of ${years.length}). Dashed lines are least squares trends.`,
+      legend: [[`High, ${slope(tx)}`, '#ec4647'], [`Low, ${slope(tn)}`, '#257de0']],
+      x: yx, y: [Math.min(...all) - .5, Math.max(...all) + .5], yFmt: v => v + '°',
+      xTicks: niceTicks(yx[0], yx[1], 6).map(v => [v, v]),
+      draw(g, sx, sy, dims) {
+        const gap = ys => { const pts = []; let prev = null; for (const r of ys) { if (prev != null && r.y - prev > 1) pts.push([r.y - .5, null]); pts.push(r); prev = r.y; } return pts; };
+        const series = (k, c) => {
+          el('path', { d: pathOf(gap(ty).map(r => Array.isArray(r) ? r : [r.y, U.t(r[k])]), sx, sy), fill: 'none', stroke: c, 'stroke-width': 2 }, g);
+          const t = k === 'tx' ? tx : tn;
+          if (t) el('line', { x1: sx(ty[0].y), x2: sx(ty.at(-1).y), y1: sy(U.t(t.a + t.b * ty[0].y)), y2: sy(U.t(t.a + t.b * ty.at(-1).y)), stroke: c, 'stroke-width': 1.2, 'stroke-dasharray': '5 4', opacity: .9 }, g);
+          if (ty.length < 40) ty.forEach(r => el('circle', { cx: sx(r.y), cy: sy(U.t(r[k])), r: 2.5, fill: c }, g));
+        };
+        series('tx', '#ec4647'); series('tn', '#257de0');
+        if (ty.some(r => r.y === year)) el('line', { x1: sx(year), x2: sx(year), y1: dims.m.t, y2: dims.H - dims.m.b, stroke: '#191919', 'stroke-width': 1, 'stroke-dasharray': '2 3', opacity: .5 }, g);
+      },
+      hover(x) { const r = ty.reduce((b, r) => Math.abs(r.y - x) < Math.abs(b.y - x) ? r : b, ty[0]); return { x: r.y, html: `<b>${r.y}</b>` + tipRow('Mean high', fT(r.tx, 2), '#ec4647') + tipRow('Mean low', fT(r.tn, 2), '#257de0') + tipRow('Days', fmtInt(r.cx)) }; },
+    });
+  }
+  // ---- long term precipitation
+  const py_ = years.filter(r => r.cp > 330);
+  if (py_.length >= 5) {
+    const yx = [years[0].y - .5, years.at(-1).y + .5];
+    const t = linreg(py_.map(r => r.y), py_.map(r => r.p));
+    makeChart(bd, {
+      title: 'Annual precipitation', caption: `Years with at least 330 days reported (${py_.length}).${t ? ` Trend ${(t.b * 10 >= 0 ? '+' : '') + fP(t.b * 10).replace(' ', ' ')} per decade.` : ''}`,
+      x: yx, y: [0, Math.max(...py_.map(r => U.p(r.p))) * 1.05], h: 160, yFmt: v => v + (UNITS === 'us' ? '″' : ''),
+      xTicks: niceTicks(yx[0], yx[1], 6).map(v => [v, v]),
+      draw(g, sx, sy) {
+        const bw = Math.max(1, Math.min(8, (sx(1) - sx(0)) - 2));
+        for (const r of py_) el('rect', { x: sx(r.y) - bw / 2, y: sy(U.p(r.p)), width: bw, height: Math.max(0, sy(0) - sy(U.p(r.p))), rx: Math.min(2, bw / 2), fill: r.y === year ? '#007a62' : '#00b894' }, g);
+      },
+      hover(x) { const r = py_.reduce((b, r) => Math.abs(r.y - x) < Math.abs(b.y - x) ? r : b, py_[0]); return { x: r.y, html: `<b>${r.y}</b>` + tipRow('Total', fP(r.p), '#00b894') + (r.cs > 300 ? tipRow('Snowfall', fS(r.sn), '#6a4ce2') : '') }; },
+    });
+  }
+  // ---- climatology: two small charts, never a dual axis
+  if (clim.some(r => r.tx != null)) {
+    const v = clim.flatMap(r => [U.t(r.tx), U.t(r.tn)]).filter(x => x != null);
+    makeChart(bd, {
+      title: `Monthly normals, temperature`, caption: baseLabel, legend: [['Mean high', '#ec4647'], ['Mean low', '#257de0']],
+      x: [.5, 12.5], y: [Math.min(...v) - 1, Math.max(...v) + 1], h: 150, yFmt: x => x + '°', xTicks: MONTHS.map((m, k) => [k + 1, m]),
+      draw(g, sx, sy) {
+        for (const [k, c] of [['tx', '#ec4647'], ['tn', '#257de0']]) {
+          el('path', { d: pathOf(clim.map(r => [r.m, U.t(r[k])]), sx, sy), fill: 'none', stroke: c, 'stroke-width': 2 }, g);
+          clim.forEach(r => r[k] != null && el('circle', { cx: sx(r.m), cy: sy(U.t(r[k])), r: 4, fill: c, stroke: '#fff', 'stroke-width': 2 }, g));
+        }
+      },
+      hover(x) { const r = clim[clamp(Math.round(x) - 1, 0, clim.length - 1)]; return r && { x: r.m, html: `<b>${MONTHS[r.m - 1]}</b>` + tipRow('Mean high', fT(r.tx), '#ec4647') + tipRow('Mean low', fT(r.tn), '#257de0') }; },
+    });
+  }
+  if (clim.some(r => r.p != null)) {
+    makeChart(bd, {
+      title: `Monthly normals, precipitation`, caption: baseLabel,
+      x: [.5, 12.5], y: [0, Math.max(...clim.map(r => U.p(r.p) || 0)) * 1.1], h: 140, yFmt: x => x + (UNITS === 'us' ? '″' : ''), xTicks: MONTHS.map((m, k) => [k + 1, m]),
+      draw(g, sx, sy) { for (const r of clim) if (r.p != null) el('rect', { x: sx(r.m) - 13, y: sy(U.p(r.p)), width: 26, height: Math.max(0, sy(0) - sy(U.p(r.p))), rx: 4, fill: '#00b894' }, g); },
+      hover(x) { const r = clim[clamp(Math.round(x) - 1, 0, clim.length - 1)]; return r && { x: r.m, html: `<b>${MONTHS[r.m - 1]}</b>` + tipRow('Normal', fP(r.p), '#00b894') }; },
+    });
+  }
+  const note = document.createElement('p'); note.className = 'small muted'; note.style.marginTop = '16px';
+  note.innerHTML = `Everything above came from one Parquet file, <code>by_station/shard=${S.shard[i]}</code>, read with HTTP range requests, then queried locally.`;
+  bd.appendChild(note);
+}
+
+// =====================================================================================
+//  Snapshot tab
+// =====================================================================================
+let snapMode = 'day', playing = false;
+const SNAP_D = {
+  tmax: { col: 'tmax / 10.0', where: 'tmax IS NOT NULL', title: 'High temperature', kind: 'div', unit: v => U.t(v), fmt: v => fT(v) },
+  tmin: { col: 'tmin / 10.0', where: 'tmin IS NOT NULL', title: 'Low temperature', kind: 'div', unit: v => U.t(v), fmt: v => fT(v) },
+  prcp: { col: 'prcp / 10.0', where: 'prcp IS NOT NULL', title: 'Precipitation', kind: 'seq', unit: v => U.p(v), fmt: v => fP(v) },
+  snow: { col: 'snow', where: 'snow IS NOT NULL', title: 'Snowfall', kind: 'seq', unit: v => U.s(v), fmt: v => fS(v) },
+  snwd: { col: 'snwd', where: 'snwd IS NOT NULL', title: 'Snow depth', kind: 'seq', unit: v => U.s(v), fmt: v => fS(v) },
+  gust: { col: 'greatest(coalesce(wsf5, 0), coalesce(wsf2, 0)) / 10.0', where: '(wsf5 IS NOT NULL OR wsf2 IS NOT NULL)', title: 'Peak gust', kind: 'seq', unit: v => U.w(v), fmt: v => fW(v) },
+};
+const SNAP_M = {
+  tanom: { sql: 'm.tmean - n.tmean', join: true, where: 'm.n_tmax >= 20 AND m.n_tmin >= 20 AND n.tmean IS NOT NULL', title: 'Mean temperature anomaly', kind: 'div', mid: 0, unit: v => U.dt(v), fmt: v => fDT(v) },
+  txanom: { sql: 'm.tmax - n.tmax', join: true, where: 'm.n_tmax >= 20 AND n.tmax IS NOT NULL', title: 'High temperature anomaly', kind: 'div', mid: 0, unit: v => U.dt(v), fmt: v => fDT(v) },
+  ppct: { sql: '100 * m.prcp / nullif(n.prcp, 0)', join: true, where: 'm.n_prcp >= 25 AND n.prcp >= 5', title: 'Precipitation, % of normal', kind: 'div', mid: 100, fixed: [0, 100, 200], unit: v => v, fmt: v => Math.round(v) + '%' },
+  prcp: { sql: 'm.prcp', where: 'm.n_prcp >= 25', title: 'Precipitation total', kind: 'seq', unit: v => U.p(v), fmt: v => fP(v) },
+  tmean: { sql: 'm.tmean', where: 'm.n_tmax >= 20 AND m.n_tmin >= 20', title: 'Mean temperature', kind: 'div', unit: v => U.t(v), fmt: v => fT(v) },
+};
+function initSnapshot() {
+  const last = M.years.at(-1).year;
+  $('#snapDate').value = `${last - 1}-07-15`;
+  $('#snapMonthIn').value = `${last - 1}-07`;
+  $$('#snapMode button').forEach(b => b.onclick = () => { snapMode = b.dataset.m; $$('#snapMode button').forEach(x => x.classList.toggle('on', x === b)); $('#snapDay').style.display = snapMode === 'day' ? '' : 'none'; $('#snapMonth').style.display = snapMode === 'month' ? '' : 'none'; });
+  $('#snapMode button').classList.add('on');
+  const shiftDay = n => { const d = new Date($('#snapDate').value + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n); $('#snapDate').value = isoDay(d); runSnapshot(); };
+  const shiftMonth = n => { let [y, m] = $('#snapMonthIn').value.split('-').map(Number); m += n; if (m < 1) { m = 12; y--; } if (m > 12) { m = 1; y++; } $('#snapMonthIn').value = `${y}-${pad2(m)}`; runSnapshot(); };
+  $('#dPrev').onclick = () => shiftDay(-1); $('#dNext').onclick = () => shiftDay(1);
+  $('#mPrev').onclick = () => shiftMonth(-1); $('#mNext').onclick = () => shiftMonth(1);
+  $('#snapRun').onclick = runSnapshot;
+  $('#snapClear').onclick = () => { playing = false; $('#snapPlay').textContent = 'Play'; $('#snapOut').innerHTML = ''; setBaseView(); };
+  $('#snapPlay').onclick = async () => {
+    playing = !playing; $('#snapPlay').textContent = playing ? 'Pause' : 'Play';
+    while (playing) {
+      if (snapMode === 'day') { const d = new Date($('#snapDate').value + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + 1); $('#snapDate').value = isoDay(d); }
+      else { let [y, m] = $('#snapMonthIn').value.split('-').map(Number); m++; if (m > 12) { m = 1; y++; } $('#snapMonthIn').value = `${y}-${pad2(m)}`; }
+      const t = performance.now(); await runSnapshot(); await new Promise(r => setTimeout(r, Math.max(150, 700 - (performance.now() - t))));
+    }
+  };
+  ['#snapVarD', '#snapVarM', '#snapDate', '#snapMonthIn'].forEach(s => $(s).addEventListener('change', runSnapshot));
+}
+async function runSnapshot() {
+  const out = $('#snapOut');
+  let sql, cfg, label;
+  try {
+    if (snapMode === 'day') {
+      const ds = $('#snapDate').value, y = +ds.slice(0, 4); cfg = SNAP_D[$('#snapVarD').value];
+      if (!yearSet.has(y)) throw new Error(`No data for ${y}.`);
+      sql = `SELECT id, ${cfg.col} AS v\nFROM read_parquet('${dailyUrl(y)}')\nWHERE date = DATE '${ds}' AND ${cfg.where}`;
+      label = `${cfg.title}, ${fmtDate(ds)}`;
+    } else {
+      const [y, mo] = $('#snapMonthIn').value.split('-').map(Number); cfg = SNAP_M[$('#snapVarM').value];
+      if (!monthlySet.has(y)) throw new Error(`No data for ${y}.`);
+      sql = `SELECT m.id, ${cfg.sql} AS v\nFROM read_parquet('${monthlyUrl(y)}') m${cfg.join ? `\nJOIN normals n ON n.id = m.id AND n.month = m.month` : ''}\nWHERE m.month = ${mo} AND ${cfg.where}`;
+      label = `${cfg.title}, ${MONTHS[mo - 1]} ${y}`;
+    }
+    $('#snapSql').textContent = sql;
+    const res = await query(sql, { label: 'snapshot' });
+    const ids = res.getChild('id').toArray(), vs = res.getChild('v').toArray();
+    const vals = new Map(); let lo = Infinity, hi = -Infinity, loI = -1, hiI = -1, sum = 0;
+    for (let k = 0; k < ids.length; k++) {
+      const i = S.index.get(ids[k]); const v = Number(vs[k]); if (i == null || !isFinite(v)) continue;
+      vals.set(i, v); sum += v; if (v < lo) { lo = v; loI = i; } if (v > hi) { hi = v; hiI = i; }
+    }
+    if (!vals.size) { out.innerHTML = `<p class="muted">No stations reported ${esc(label)}.</p>`; setBaseView(); return; }
+    setValueView(vals, { kind: cfg.kind, title: label, fmt: cfg.fmt, unitFn: cfg.unit, domain: cfg.fixed || (cfg.mid != null ? [null, cfg.mid, null] : null) });
+    if (cfg.mid != null && !cfg.fixed) {   // anomaly: symmetric domain around the midpoint
+      const arr = [...vals.values()]; const half = Math.max(Math.abs(quantile(arr, .02) - cfg.mid), Math.abs(quantile(arr, .98) - cfg.mid)) || 1;
+      setValueView(vals, { kind: 'div', title: label, fmt: cfg.fmt, unitFn: cfg.unit, domain: [cfg.mid - half, cfg.mid, cfg.mid + half] });
+    }
+    const pick = i => `<a href="#" data-open="${i}">${esc(S.name[i])}</a> <span class="muted">${esc(placeOf(i))}</span>`;
+    out.innerHTML = `<div class="kv">
+      <span class="k">Stations</span><span>${fmtInt(vals.size)}</span>
+      <span class="k">Highest</span><span>${cfg.fmt(hi)} · ${pick(hiI)}</span>
+      <span class="k">Lowest</span><span>${cfg.fmt(lo)} · ${pick(loI)}</span>
+      <span class="k">Mean</span><span>${cfg.fmt(sum / vals.size)}</span></div>`;
+  } catch (e) { out.innerHTML = `<div class="err">${esc(e.message || e)}</div>`; playing = false; $('#snapPlay').textContent = 'Play'; }
+}
+document.addEventListener('click', e => { const a = e.target.closest('[data-open]'); if (a) { e.preventDefault(); openStation(+a.dataset.open, { fly: true }); } });
+
+// =====================================================================================
+//  Storm tab: link target for the Hurricane Track Archive
+// =====================================================================================
+// Track formats accepted, one point per line (or ';' separated):
+//   lat,lon,YYYYMMDDHH                       (the link format; also ISO times)
+//   Oct 21 2145  20.6°N  86.8°W  130 ...     (rows copied from the Hurricane Track Archive's track table)
+// Archive rows carry no year, so it comes from the Name box (e.g. "Wilma 2005") and rolls over at New Year.
+const MON = { jan: 0, feb: 1, mar: 2, apr: 3, may: 4, jun: 5, jul: 6, aug: 7, sep: 8, oct: 9, nov: 10, dec: 11 };
+const ARCH_ROW = /^([A-Za-z]{3})\s+(\d{1,2})\s+(\d{2})(\d{2})\s+(\d+(?:\.\d+)?)\s*°?\s*([NS])\s+(\d+(?:\.\d+)?)\s*°?\s*([EW])/;
+function parseTrack(text, nameForYear = '') {
+  const pts = []; let archiveRows = 0, needYear = false;
+  const ym = String(nameForYear).match(/\b(1[7-9]\d\d|20\d\d)\b/);
+  let year = ym ? +ym[1] : null, lastMon = -1;
+  for (const raw of text.split(/[;\n]+/)) {
+    const line = raw.trim(); if (!line) continue;
+    const a = line.match(ARCH_ROW);
+    if (a && MON[a[1].toLowerCase()] != null) {
+      archiveRows++;
+      if (year == null) { needYear = true; continue; }
+      const mo = MON[a[1].toLowerCase()];
+      if (lastMon >= 0 && mo < lastMon) year++;            // track crossed New Year
+      lastMon = mo;
+      const lat = +a[5] * (a[6] === 'S' ? -1 : 1), lon = +a[7] * (a[8] === 'W' ? -1 : 1);
+      pts.push({ lat, lon, t: Date.UTC(year, mo, +a[2], +a[3], +a[4]) });
+      continue;
+    }
+    const p = line.split(/[,\s]+/); if (p.length < 3) continue;
+    const lat = +p[0], lon = +p[1], t = p[2];
+    let ms;
+    if (/^\d{10}$/.test(t)) ms = Date.UTC(+t.slice(0, 4), +t.slice(4, 6) - 1, +t.slice(6, 8), +t.slice(8, 10));
+    else if (/^\d{8}$/.test(t)) ms = Date.UTC(+t.slice(0, 4), +t.slice(4, 6) - 1, +t.slice(6, 8), 12);
+    else ms = Date.parse(t);
+    if (isFinite(lat) && isFinite(lon) && isFinite(ms)) pts.push({ lat, lon, t: ms });
+  }
+  pts.sort((a, b) => a.t - b.t);
+  pts.needYear = needYear && !pts.length; pts.archiveRows = archiveRows;
+  return pts;
+}
+// closest approach of point to the track; returns {km, t}
+function closestApproach(lat, lon, pts) {
+  const k = Math.cos(lat * Math.PI / 180) * 111.32;
+  let best = { km: Infinity, t: 0 };
+  for (let j = 0; j < pts.length; j++) {
+    const a = pts[j], b = pts[j + 1] || pts[j];
+    let dlo = b.lon - a.lon; if (dlo > 180) dlo -= 360; if (dlo < -180) dlo += 360;
+    let plo = lon - a.lon; if (plo > 180) plo -= 360; if (plo < -180) plo += 360;
+    const ax = 0, ay = 0, bx = dlo * k, by = (b.lat - a.lat) * 110.57, qx = plo * k, qy = (lat - a.lat) * 110.57;
+    const L2 = bx * bx + by * by, f = L2 ? clamp(((qx - ax) * bx + (qy - ay) * by) / L2, 0, 1) : 0;
+    const dx = qx - f * bx, dy = qy - f * by, d = Math.hypot(dx, dy);
+    if (d < best.km) best = { km: d, t: a.t + f * (b.t - a.t) };
+  }
+  return best;
+}
+let stormRows = [];
+async function runStorm({ fromHash = false } = {}) {
+  const name = $('#stName').value.trim() || 'Storm';
+  const pts = parseTrack($('#stPts').value, name), R = +$('#stR').value, out = $('#stOut');
+  if (pts.needYear) { out.innerHTML = '<div class="err">The archive\'s track table has no year. Add it to Name, for example "Wilma 2005".</div>'; return; }
+  if (pts.length < 2) { out.innerHTML = '<div class="err">Need at least two track points.</div>'; return; }
+  // Dateline: unwrap longitudes so each step takes the short way (179.8 then 180.2, not -180).
+  // Leaflet draws past 180 correctly, and the distance and bounding box maths below handle it too.
+  for (let i = 1; i < pts.length; i++) {
+    while (pts[i].lon - pts[i - 1].lon > 180) pts[i].lon -= 360;
+    while (pts[i].lon - pts[i - 1].lon < -180) pts[i].lon += 360;
+  }
+  const wrap180 = lon => ((lon + 180) % 360 + 360) % 360 - 180;
+  setHash({ view: 'storm', name, pts: pts.map(p => `${p.lat.toFixed(2)},${wrap180(p.lon).toFixed(2)},${new Date(p.t).toISOString().slice(0, 13).replace(/[-T]/g, '')}`).join(';'), r: R, station: '', year: '' });
+  overlay.clearLayers();
+  const line = L.polyline(pts.map(p => [p.lat, p.lon]), { color: '#f47230', weight: 2.5, opacity: .9 });
+  // line and fixes travel together, so redrawing the station layer never drops the dots
+  const track = L.featureGroup([line, ...pts.map(p => L.circleMarker([p.lat, p.lon], { radius: 2.5, color: '#f47230', weight: 1, fillOpacity: 1 })
+    .bindTooltip(new Date(p.t).toISOString().slice(0, 16).replace('T', ' ') + ' UTC'))]).addTo(overlay);
+  if (fromHash || !map.getBounds().intersects(line.getBounds())) map.fitBounds(line.getBounds().pad(.25));
+
+  // candidate stations: bbox prefilter, then exact distance to the track
+  const H = 36 * 3600e3, y0 = new Date(pts[0].t - H).getUTCFullYear(), y1 = new Date(pts.at(-1).t + H).getUTCFullYear();
+  const latPad = R / 110 + .1, lats = pts.map(p => p.lat), lons = pts.map(p => p.lon);
+  const bb = [Math.min(...lats) - latPad, Math.max(...lats) + latPad];
+  const lonPad = R / (111 * Math.cos(Math.max(Math.abs(bb[0]), Math.abs(bb[1])) * Math.PI / 180) || 1) + .1;
+  const lb = [Math.min(...lons) - lonPad, Math.max(...lons) + lonPad];
+  const cand = [];
+  for (let i = 0; i < S.n; i++) {
+    if (S.ly[i] < y0 || S.fy[i] > y1 || !(S.np[i] || S.nw[i])) continue;
+    if (S.lat[i] < bb[0] || S.lat[i] > bb[1]) continue;
+    const lon = S.lon[i]; if (!((lon >= lb[0] && lon <= lb[1]) || (lon + 360 >= lb[0] && lon + 360 <= lb[1]) || (lon - 360 >= lb[0] && lon - 360 <= lb[1]))) continue;
+    const ca = closestApproach(S.lat[i], S.lon[i], pts);
+    if (ca.km <= R) cand.push({ i, km: ca.km, d0: isoDay(new Date(ca.t - H)), d1: isoDay(new Date(ca.t + H)) });
+  }
+  if (!cand.length) { out.innerHTML = `<p class="muted">No GHCN stations within ${R} km of the track while it was active.</p>`; setBaseView(); overlay.addLayer(track); return; }
+  const years = yearsBetween(y0, y1, yearSet);
+  if (!years.length) { out.innerHTML = `<p class="muted">No daily files for ${y0}.</p>`; return; }
+  out.innerHTML = `<p class="small muted"><span class="spinner"></span> Matching ${fmtInt(cand.length)} stations within ${R} km…</p>`;
+  try {
+    await query(`CREATE OR REPLACE TEMP TABLE cand (id VARCHAR, km DOUBLE, d0 DATE, d1 DATE)`, { quiet: true });
+    for (let k = 0; k < cand.length; k += 1500) {
+      await query(`INSERT INTO cand VALUES ${cand.slice(k, k + 1500).map(c => `('${S.id[c.i]}', ${c.km.toFixed(1)}, DATE '${c.d0}', DATE '${c.d1}')`).join(',')}`, { quiet: true });
+    }
+    const dmin = cand.reduce((a, c) => c.d0 < a ? c.d0 : a, '9999'), dmax = cand.reduce((a, c) => c.d1 > a ? c.d1 : a, '0000');
+    // one read of the year files; totals and the day by day view both come from this local table
+    const sql = `CREATE OR REPLACE TEMP TABLE stday AS
+SELECT c.id, c.km, c.d0, c.d1, d.date, d.prcp / 10.0 AS prcp,
+  nullif(greatest(coalesce(d.wsf5, 0), coalesce(d.wsf2, 0)), 0) / 10.0 AS gust
+FROM read_parquet([${years.map(y => `'${dailyUrl(y)}'`).join(', ')}]) d
+JOIN cand c ON d.id = c.id AND d.date BETWEEN c.d0 AND c.d1
+WHERE d.date BETWEEN DATE '${dmin}' AND DATE '${dmax}'`;
+    $('#stSql').textContent = sql;
+    await query(sql, { label: 'storm' });
+    const stat = lastStat;
+    stormRows = (await rowsOf(`SELECT id, km, sum(prcp) AS total_mm, max(prcp) AS max_day_mm,
+        strftime(arg_max(date, prcp), '%Y-%m-%d') AS max_day, count(prcp) AS days, max(gust) AS gust_ms,
+        strftime(min(d0), '%Y-%m-%d') AS d0, strftime(max(d1), '%Y-%m-%d') AS d1
+      FROM stday GROUP BY id, km`, { quiet: true })).map(r => ({ ...r, i: S.index.get(r.id) })).filter(r => r.i != null);
+    const daily = await rowsOf(`SELECT id, strftime(date, '%Y-%m-%d') AS ds, prcp AS p, gust AS g FROM stday
+      WHERE prcp IS NOT NULL OR gust IS NOT NULL ORDER BY date`, { quiet: true });
+    $('#netstat').innerHTML = stat;
+    const byDay = new Map();
+    for (const r of daily) {
+      const i = S.index.get(r.id); if (i == null) continue;
+      let d = byDay.get(r.ds); if (!d) byDay.set(r.ds, d = { ds: r.ds, rows: [] });
+      d.rows.push({ i, p: r.p, g: r.g });
+    }
+    const kmOf = new Map(stormRows.map(r => [r.i, r.km]));
+    const days = [...byDay.values()].sort((a, b) => a.ds < b.ds ? -1 : 1).map(d => {
+      const rain = d.rows.filter(r => r.p != null).sort((a, b) => b.p - a.p), gust = d.rows.filter(r => r.g != null).sort((a, b) => b.g - a.g);
+      return { ...d, rain, gust, maxP: rain[0]?.p ?? 0, heavy: rain.filter(r => r.p >= 25).length };
+    });
+    const rain = stormRows.filter(r => r.total_mm != null);
+    stormCtx = { name, pts, R, track, days, kmOf, cur: 'total', dayLayer: null };
+    const top = rain.slice().sort((a, b) => b.total_mm - a.total_mm)[0];
+    const gusts = stormRows.filter(r => r.gust_ms != null).sort((a, b) => b.gust_ms - a.gust_ms);
+    out.innerHTML = `<div class="kv">
+        <span class="k">Window</span><span>${fmtDate(dmin)} to ${fmtDate(dmax)}</span>
+        <span class="k">Stations</span><span>${fmtInt(cand.length)} within ${R} km, ${fmtInt(rain.length)} reported rain</span>
+        ${top ? `<span class="k">Wettest</span><span>${fP(top.total_mm)} · <a href="#" data-storm="${top.i}">${esc(S.name[top.i])}</a></span>` : ''}
+        ${gusts[0] ? `<span class="k">Peak gust</span><span>${fW(gusts[0].gust_ms)} · <a href="#" data-storm="${gusts[0].i}">${esc(S.name[gusts[0].i])}</a></span>` : ''}
+      </div>
+      ${days.length ? `<h3>Day by day</h3><div id="stDayChart"></div>
+      <div class="chips" id="stDays"><span class="chip" data-day="total">Storm total</span>${days.map(d => `<span class="chip" data-day="${d.ds}">${fmtShortDay(d.ds)}</span>`).join('')}</div>
+      <div id="stDayInfo" class="small" style="margin-top:8px"></div>` : ''}
+      <div class="tablewrap" id="stTable"></div>
+      <div class="row" style="margin-top:10px"><button class="btn ghost" id="stToEvents" title="Hottest, coldest, wettest and windiest readings around the track on these dates">Extremes around the track →</button></div>`;
+    if (days.length) drawStormDayChart();
+    $('#stToEvents').onclick = () => eventsFromStorm();
+    showStormDay('total');
+  } catch (e) { out.innerHTML = `<div class="err">${esc(e.message || e)}</div>`; }
+}
+let stormCtx = null;
+const fmtShortDay = ds => `${+ds.slice(8, 10)} ${MONTHS[+ds.slice(5, 7) - 1]}`;
+function drawStormDayChart() {
+  const { days } = stormCtx, host = $('#stDayChart'); host.innerHTML = '';
+  const n = days.length, step = Math.ceil(n / 8);
+  const c = makeChart(host, {
+    title: 'Wettest gauge each day', caption: 'The highest single station total on each observation day. Click a bar or a date below to map that day.',
+    x: [-.6, n - .4], y: [0, Math.max(...days.map(d => U.p(d.maxP))) * 1.08 || 1], h: 150,
+    yFmt: v => v + (UNITS === 'us' ? '″' : ''), xTicks: days.map((d, k) => k % step ? null : [k, fmtShortDay(d.ds)]).filter(Boolean),
+    draw(g, sx, sy) {
+      const bw = Math.max(3, Math.min(34, (sx(1) - sx(0)) * .7));
+      days.forEach((d, k) => el('rect', { x: sx(k) - bw / 2, y: sy(U.p(d.maxP)), width: bw, height: Math.max(0, sy(0) - sy(U.p(d.maxP))), rx: Math.min(4, bw / 2),
+        fill: stormCtx.cur === d.ds ? '#1757ac' : '#6aabf1' }, g));
+    },
+    hover(x) {
+      const k = clamp(Math.round(x), 0, n - 1), d = days[k];
+      return { x: k, html: `<b>${fmtDate(d.ds)}</b>` + (d.rain[0] ? tipRow('Wettest', `${fP(d.rain[0].p)} · ${esc(S.name[d.rain[0].i])}`, '#338ced') : '') +
+        (d.gust[0] ? tipRow('Peak gust', `${fW(d.gust[0].g)} · ${esc(S.name[d.gust[0].i])}`, '#f47230') : '') +
+        tipRow('Stations reporting', fmtInt(d.rain.length)) + tipRow(`At least ${UNITS === 'us' ? '1 in' : '25 mm'}`, fmtInt(d.heavy)) };
+    },
+  });
+  c.svg.addEventListener('click', e => {
+    const r = c.svg.getBoundingClientRect(), W = 560, ml = 42, mr = 10;
+    const xv = -.6 + ((e.clientX - r.left) / r.width * W - ml) / (W - ml - mr) * n;
+    showStormDay(days[clamp(Math.round(xv), 0, n - 1)].ds);
+  });
+  c.svg.style.cursor = 'pointer';
+}
+// 'total' or one observation day (YYYY-MM-DD): map it, highlight that day's part of the track, list the stations
+function showStormDay(key) {
+  const sc = stormCtx; if (!sc) return;
+  sc.cur = key;
+  $$('#stDays .chip').forEach(c => { const on = c.dataset.day === key; c.style.background = on ? 'var(--ink)' : ''; c.style.color = on ? '#fff' : ''; c.style.borderColor = on ? 'var(--ink)' : ''; });
+  if (sc.dayLayer) { overlay.removeLayer(sc.dayLayer); sc.dayLayer = null; }
+  if (!overlay.hasLayer(sc.track)) overlay.addLayer(sc.track);
+  if ($('#stDayChart')) drawStormDayChart();
+  if (key === 'total') {
+    const vals = new Map(stormRows.filter(r => r.total_mm != null).map(r => [r.i, r.total_mm]));
+    setValueView(vals, { kind: 'seq', title: `${sc.name}: storm total precipitation`, fmt: v => fP(v), unitFn: v => U.p(v), sizeBy: true });
+    if ($('#stDayInfo')) $('#stDayInfo').innerHTML = '';
+    renderStormTable('total_mm');
+    return;
+  }
+  const d = sc.days.find(x => x.ds === key); if (!d) return;
+  const vals = new Map(d.rain.map(r => [r.i, r.p]));
+  setValueView(vals, { kind: 'seq', title: `${sc.name}: precipitation on ${fmtDate(key)}`, fmt: v => fP(v), unitFn: v => U.p(v), sizeBy: true });
+  // the track during that UTC day, plus the centre at 12Z
+  const t0 = Date.parse(key + 'T00:00:00Z'), t1 = t0 + 864e5, at = t => {
+    const p = sc.pts; if (t <= p[0].t) return p[0]; if (t >= p.at(-1).t) return p.at(-1);
+    let j = 0; while (p[j + 1].t < t) j++; const a = p[j], b = p[j + 1], f = (t - a.t) / (b.t - a.t || 1);
+    return { lat: a.lat + (b.lat - a.lat) * f, lon: a.lon + (b.lon - a.lon) * f, t };
+  };
+  const seg = [at(t0), ...sc.pts.filter(p => p.t > t0 && p.t < t1), at(t1)].filter(p => p.t >= sc.pts[0].t && p.t <= sc.pts.at(-1).t);
+  const layers = [];
+  if (seg.length > 1 && t1 > sc.pts[0].t && t0 < sc.pts.at(-1).t) layers.push(L.polyline(seg.map(p => [p.lat, p.lon]), { color: '#191919', weight: 5, opacity: .75 }));
+  const noon = t0 + 432e5;
+  if (noon >= sc.pts[0].t && noon <= sc.pts.at(-1).t) { const c = at(noon); layers.push(L.circleMarker([c.lat, c.lon], { radius: 6, color: '#191919', weight: 2, fillColor: '#f47230', fillOpacity: 1 }).bindTooltip(`Centre at 12:00 UTC, ${fmtDate(key)}`)); }
+  sc.dayLayer = L.featureGroup(layers).addTo(overlay);
+  $('#stDayInfo').innerHTML = `<div class="kv">
+      <span class="k">Day</span><span>${fmtDate(key)} · ${fmtInt(d.rain.length)} gauges reporting</span>
+      ${d.rain[0] ? `<span class="k">Wettest</span><span>${fP(d.rain[0].p)} · <a href="#" data-storm="${d.rain[0].i}">${esc(S.name[d.rain[0].i])}</a></span>` : ''}
+      ${d.gust[0] ? `<span class="k">Peak gust</span><span>${fW(d.gust[0].g)} · <a href="#" data-storm="${d.gust[0].i}">${esc(S.name[d.gust[0].i])}</a></span>` : ''}
+    </div>`;
+  const np = v => v == null ? '·' : U.p(v).toFixed(UNITS === 'us' ? 2 : 0);
+  const rows = d.rows.slice().sort((a, b) => (b.p ?? -1) - (a.p ?? -1) || (b.g ?? -1) - (a.g ?? -1)).slice(0, 150);
+  $('#stTable').innerHTML = `<table class="grid"><thead><tr><th>Station</th><th class="n">Rain ${U.pu} ↓</th><th class="n">Gust ${U.wu}</th><th class="n">km</th></tr></thead><tbody>` +
+    rows.map(r => `<tr class="click" data-storm="${r.i}"><td title="${esc(S.name[r.i])} · ${esc(S.id[r.i])}" style="max-width:170px;overflow:hidden;text-overflow:ellipsis">${esc(S.name[r.i])} <span class="muted">${esc(S.state[r.i] || S.cc[r.i])}</span></td><td class="n">${np(r.p)}</td><td class="n">${r.g ? U.w(r.g).toFixed(0) : '·'}</td><td class="n">${(sc.kmOf.get(r.i) ?? 0).toFixed(0)}</td></tr>`).join('') + '</tbody></table>';
+}
+document.addEventListener('click', e => { const c = e.target.closest('[data-day]'); if (c) showStormDay(c.dataset.day); });
+function renderStormTable(sortKey) {
+  const rows = stormRows.slice().sort((a, b) => (b[sortKey] ?? -1) - (a[sortKey] ?? -1)).slice(0, 150);
+  const th = (k, l) => `<th class="n" data-sort="${k}">${l}${k === sortKey ? ' ↓' : ''}</th>`;
+  const np = v => v == null ? '·' : U.p(v).toFixed(UNITS === 'us' ? 2 : 0);
+  $('#stTable').innerHTML = `<table class="grid"><thead><tr><th>Station</th>${th('total_mm', 'Total ' + U.pu)}${th('max_day_mm', 'Max day')}${th('gust_ms', 'Gust ' + U.wu)}${th('km', 'km')}</tr></thead><tbody>` +
+    rows.map(r => `<tr class="click" data-storm="${r.i}"><td title="${esc(S.name[r.i])} · ${esc(S.id[r.i])}" style="max-width:150px;overflow:hidden;text-overflow:ellipsis">${esc(S.name[r.i])} <span class="muted">${esc(S.state[r.i] || S.cc[r.i])}</span></td><td class="n">${np(r.total_mm)}</td><td class="n">${np(r.max_day_mm)}</td><td class="n">${r.gust_ms ? U.w(r.gust_ms).toFixed(0) : '·'}</td><td class="n">${r.km.toFixed(0)}</td></tr>`).join('') + '</tbody></table>';
+  $$('#stTable th[data-sort]').forEach(t => t.onclick = () => renderStormTable(t.dataset.sort));
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest('[data-storm]'); if (!a) return; e.preventDefault();
+  const r = stormRows.find(r => r.i === +a.dataset.storm);
+  openStation(+a.dataset.storm, { fly: true, year: r ? +r.d0.slice(0, 4) : null, window: r ? [r.d0, r.d1] : null });
+});
+// ---------- storm picker: reads the tracks embedded in the Hurricane Track Archive's own page.
+// Needs the archive to send Access-Control-Allow-Origin (its _headers file). Fetched once, on first use.
+const BASIN_LABEL = { AL: 'Atlantic', EP: 'E. Pacific', CP: 'C. Pacific', WP: 'W. Pacific', NI: 'N. Indian', SI: 'S.W. Indian', AU: 'Australian region',
+  SP: 'S. Pacific', SA: 'S. Atlantic', MD: 'Mediterranean', AR: 'Arctic', SO: 'Southern Ocean', GL: 'Great Lakes', BS: 'Black Sea' };
+const shSplit = (b, lon0) => { if (b !== 'SI' && b !== 'SP' && b !== 'AU') return b; const l = ((lon0 % 360) + 360) % 360; return l < 90 ? 'SI' : l < 160 ? 'AU' : 'SP'; };
+let archP = null, ARCH = null;
+function loadArchive() {
+  if (archP) return archP;
+  archP = (async () => {
+    const res = await fetch(HURRICANE_URL.replace(/#.*$/, ''), { mode: 'cors', credentials: 'omit' });
+    if (!res.ok) throw new Error(`archive returned ${res.status}`);
+    const html = await res.text();
+    const grab = id => { const m = html.match(new RegExp(`<script type="text/plain" id="${id}">([^<]+)<\/script>`)); if (!m) throw new Error(`no ${id} in the archive page`); return m[1].trim(); };
+    const unzip = async b64 => {
+      const bin = atob(b64), u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i);
+      return JSON.parse(await new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream('gzip'))).text());
+    };
+    const [h, w] = await Promise.all([unzip(grab('storm-data')), unzip(grab('world-data'))]);
+    const list = [];
+    for (const [d, src] of [[h, 'h'], [w, 'w']]) {
+      const K = d.stride || 7, cols = d.packed || [];
+      for (const a of d.storms) {
+        const [id, name, basin0, startIso] = a, ex = a[20] && typeof a[20] === 'object' ? a[20] : {};
+        if (src === 'h' && ex.np) continue;           // guest copy of a world storm (South Atlantic storms also use X ids, so test the flag)
+        if (src === 'w' && ex.host) continue;         // world copy of a Hurricanes storm
+        const p = a[10];
+        list.push({ id, src, K, cols, p, unpacked: !cols.length, year: +startIso.slice(0, 4), t0: Date.parse(startIso + ':00Z'),
+          basin: shSplit(basin0, p[2] / 10), et: !!ex.et,
+          label: name === 'Unnamed' ? (src === 'h' && id[0] !== 'X' ? `Unnamed ${id.slice(2, 4)}` : 'Unnamed') : name, aka: a[12] || '' });
+        list.at(-1).key = fold(`${list.at(-1).label} ${list.at(-1).aka}`);
+      }
+    }
+    list.sort((a, b) => a.t0 - b.t0);
+    return (ARCH = list);
+  })();
+  archP.catch(() => { archP = null; });
+  return archP;
+}
+// fixes are delta-encoded in the packed columns, exactly as the archive stores them
+function archTrack(s) {
+  if (!s.unpacked) { const p = s.p, K = s.K; for (let i = K; i < p.length; i += K) for (const c of s.cols) p[i + c] += p[i - K + c]; s.unpacked = true; }
+  const out = []; for (let o = 0; o < s.p.length; o += s.K) out.push({ lat: s.p[o + 1] / 10, lon: s.p[o + 2] / 10, t: s.t0 + s.p[o] * 60000 });
+  return out;
+}
+const fmtShort = ms => { const d = new Date(ms); return `${d.getUTCDate()} ${MONTHS[d.getUTCMonth()]}`; };
+async function renderPicker() {
+  const box = $('#pkList'), msg = $('#pkMsg');
+  if (!ARCH) msg.innerHTML = '<span class="spinner"></span> Loading storms from the Hurricane Track Archive (about 3 MB, once)…';
+  let list;
+  try { list = await loadArchive(); }
+  catch (e) { msg.innerHTML = `Couldn't load the storm list from the archive (${esc(e.message || e)}). Paste a track below instead.`; box.style.display = 'none'; return; }
+  const y = +$('#pkYear').value, q = fold($('#pkName').value.trim()), terms = q.split(/\s+/).filter(Boolean);
+  const nameOk = s => terms.length ? terms.every(t => s.key.includes(t)) : true;
+  let hits = list.filter(s => nameOk(s) && (y ? s.year === y : !!q)), anyYear = false;
+  if (!hits.length && q && y) { hits = list.filter(nameOk); anyYear = hits.length > 0; }   // name typed with the wrong year still set
+  const total = hits.length; hits = hits.slice(0, 200);
+  box.innerHTML = hits.map(s => {
+    const tr = archTrack(s);
+    const aka = q && s.aka && !fold(s.label).includes(terms[0]) ? ` <span class="muted small">(${esc(s.aka)})</span>` : '';
+    return `<div data-pk="${s.src}:${s.id}"><b>${esc(s.label)}</b>${aka} <span class="muted small">${q && (!y || anyYear) ? s.year + ' · ' : ''}${esc(BASIN_LABEL[s.basin] || s.basin)}${s.et ? ' · extratropical' : ''} · ${fmtShort(tr[0].t)} to ${fmtShort(tr.at(-1).t)}</span></div>`;
+  }).join('') || '<div class="muted">No storms match</div>';
+  box.style.display = 'block';
+  msg.textContent = `${anyYear ? `None in ${y}, showing every year. ` : ''}${fmtInt(total)} storm${total === 1 ? '' : 's'}${total > 200 ? ', first 200 shown' : ''}. ${fmtInt(list.length)} in the archive.`;
+}
+$('#pkList').addEventListener('click', e => {
+  const d = e.target.closest('[data-pk]'); if (!d || !ARCH) return;
+  const [src, id] = d.dataset.pk.split(':'), s = ARCH.find(x => x.src === src && x.id === id); if (!s) return;
+  const tr = archTrack(s), stamp = ms => new Date(ms).toISOString().slice(0, 13).replace(/[-T]/g, '');
+  $('#stName').value = s.label.startsWith(String(s.year)) ? s.label : `${s.label} ${s.year}`;
+  $('#stPts').value = tr.map(p => `${p.lat.toFixed(1)},${(((p.lon + 180) % 360 + 360) % 360 - 180).toFixed(1)},${stamp(p.t)}`).join('\n');
+  runStorm({ fromHash: true });
+});
+let pkT = 0;
+['#pkYear', '#pkName'].forEach(sel => $(sel).addEventListener('input', () => { clearTimeout(pkT); pkT = setTimeout(renderPicker, 150); }));
+if (HURRICANE_URL) {
+  $('#pkBox').style.display = '';
+  $('#pkYear').value = new Date().getUTCFullYear() - 1;
+}
+$('#stR').addEventListener('input', () => { $('#stRV').textContent = `${$('#stR').value} km`; });
+$('#stRun').onclick = () => runStorm();
+$('#stClear').onclick = () => { stormRows = []; stormCtx = null; $('#stOut').innerHTML = ''; $('#stPts').value = ''; $('#stName').value = ''; setBaseView(); setHash({ name: '', pts: '', r: '' }); };
+
+// =====================================================================================
+//  Events tab: extremes inside a date range and an area
+// =====================================================================================
+const evLayer = L.layerGroup();
+let evBox = null, evRect = null, evDraw = null, evStats = null, evJustDrew = false, evKeepTrack = false;
+const EV_MAP = {
+  tx: { title: 'Highest temperature', kind: 'div', fmt: v => fT(v), unit: v => U.t(v) },
+  tn: { title: 'Lowest temperature', kind: 'div', fmt: v => fT(v), unit: v => U.t(v) },
+  p: { title: 'Total precipitation', kind: 'seq', fmt: v => fP(v), unit: v => U.p(v) },
+  pmax: { title: 'Wettest day', kind: 'seq', fmt: v => fP(v), unit: v => U.p(v) },
+  sn: { title: 'Total snowfall', kind: 'seq', fmt: v => fS(v), unit: v => U.s(v) },
+  g: { title: 'Peak gust', kind: 'seq', fmt: v => fW(v), unit: v => U.w(v) },
+};
+const boxText = b => `${b.getSouth().toFixed(1)}° to ${b.getNorth().toFixed(1)}° lat, ${b.getWest().toFixed(1)}° to ${b.getEast().toFixed(1)}° lon`;
+function stopDraw() { if (!evDraw) return; evDraw = null; map.dragging.enable(); $('#mapEl').style.cursor = ''; }
+function setEvBox(b) {
+  evBox = b; evLayer.clearLayers();
+  if (b) { evRect = L.rectangle(b, { color: '#191919', weight: 1.5, dashArray: '5 4', fillOpacity: .04 }).addTo(evLayer); $('#evAreaMsg').textContent = boxText(b); }
+  $$('#evArea button').forEach(x => x.classList.toggle('on', x.dataset.a === (b ? 'box' : 'view')));
+  if (!b) $('#evAreaMsg').textContent = 'Uses whatever the map shows when you press Find.';
+}
+function startDraw() {
+  evDraw = { start: null }; map.dragging.disable(); $('#mapEl').style.cursor = 'crosshair';
+  $$('#evArea button').forEach(x => x.classList.toggle('on', x.dataset.a === 'box'));
+  $('#evAreaMsg').textContent = 'Drag on the map to draw the box.';
+}
+map.on('mousedown', e => {
+  if (!evDraw) return;
+  evDraw.start = e.latlng; evLayer.clearLayers();
+  evRect = L.rectangle([e.latlng, e.latlng], { color: '#191919', weight: 1.5, dashArray: '5 4', fillOpacity: .04 }).addTo(evLayer);
+});
+map.on('mousemove', e => { if (evDraw && evDraw.start && evRect) evRect.setBounds(L.latLngBounds(evDraw.start, e.latlng)); });
+map.on('mouseup', e => {
+  if (!evDraw || !evDraw.start) return;
+  const b = L.latLngBounds(evDraw.start, e.latlng); stopDraw();
+  evJustDrew = true; setTimeout(() => { evJustDrew = false; }, 60);
+  if (Math.abs(b.getNorth() - b.getSouth()) < .02 || Math.abs(b.getEast() - b.getWest()) < .02) { setEvBox(null); $('#evAreaMsg').textContent = 'That box was too small. Using the map view.'; return; }
+  setEvBox(b);
+});
+function initEvents() {
+  const last = isoDay(new Date(S.maxLast * 864e5));
+  $('#evTo').value = last; $('#evFrom').value = isoDay(new Date(S.maxLast * 864e5 - 6 * 864e5));
+  $$('#evArea button').forEach(b => b.onclick = () => b.dataset.a === 'box' ? startDraw() : (stopDraw(), setEvBox(null)));
+  $('#evRun').onclick = () => runEvents();
+  $('#evClear').onclick = () => { evStats = null; stopDraw(); setEvBox(null); $('#evOut').innerHTML = ''; setBaseView(); setHash({ ev: '' }); };
+  $('#evMap').onchange = () => evStats && mapEvents();
+}
+// from the Storm tab: the track's dates, and its outline padded by the search radius
+function eventsFromStorm() {
+  evKeepTrack = true;
+  const sc = stormCtx; if (!sc) return;
+  const lats = sc.pts.map(p => p.lat), lons = sc.pts.map(p => p.lon), pad = sc.R / 110;
+  const s = Math.min(...lats) - pad, n = Math.max(...lats) + pad, k = Math.cos(Math.max(Math.abs(s), Math.abs(n)) * Math.PI / 180) || .2;
+  setTab('events');
+  $('#evFrom').value = isoDay(new Date(sc.pts[0].t)); $('#evTo').value = isoDay(new Date(sc.pts.at(-1).t));
+  setEvBox(L.latLngBounds([s, Math.min(...lons) - pad / k], [n, Math.max(...lons) + pad / k]));
+  runEvents();
+}
+async function runEvents({ fromHash = false } = {}) {
+  const out = $('#evOut'), d0 = $('#evFrom').value, d1 = $('#evTo').value;
+  const fail = m => { out.innerHTML = `<div class="err">${esc(m)}</div>`; };
+  if (!d0 || !d1 || d1 < d0) return fail('Pick a start date and an end date after it.');
+  const days = Math.round((Date.parse(d1) - Date.parse(d0)) / 864e5) + 1;
+  if (days > 366) return fail('Pick a range of a year or less.');
+  const b = evBox || map.getBounds();
+  const s = Math.max(-90, b.getSouth()), n = Math.min(90, b.getNorth());
+  let w = b.getWest(), e = b.getEast(); if (e - w >= 360) { w = -180; e = 180; }
+  const y0 = +d0.slice(0, 4), y1 = +d1.slice(0, 4), ids = [];
+  for (let i = 0; i < S.n; i++) {
+    if (S.ly[i] < y0 || S.fy[i] > y1 || S.lat[i] < s || S.lat[i] > n) continue;
+    const lo = S.lon[i]; if (!((lo >= w && lo <= e) || (lo + 360 >= w && lo + 360 <= e) || (lo - 360 >= w && lo - 360 <= e))) continue;
+    ids.push(S.id[i]);
+  }
+  if (!ids.length) return fail('No stations were active in that area on those dates.');
+  if (ids.length * days > 4e6) return fail(`That is ${fmtInt(ids.length)} stations over ${days} days, more than the browser can hold at once. Zoom in, draw a smaller box or shorten the dates.`);
+  const years = yearsBetween(y0, y1, yearSet);
+  if (!years.length) return fail(`No daily files for ${y0}${y1 !== y0 ? ' to ' + y1 : ''}.`);
+  setHash({ view: 'events', ev: `${d0},${d1}` + (evBox ? `,${s.toFixed(2)},${w.toFixed(2)},${n.toFixed(2)},${e.toFixed(2)}` : '') });
+  if (!evKeepTrack) overlay.clearLayers();   // a storm track only stays when the lookup came from that storm
+  evKeepTrack = false;
+  out.innerHTML = `<p class="small muted"><span class="spinner"></span> Reading ${days} day${days > 1 ? 's' : ''} for ${fmtInt(ids.length)} stations…</p>`;
+  try {
+    await query(`CREATE OR REPLACE TEMP TABLE evc (id VARCHAR)`, { quiet: true });
+    for (let k = 0; k < ids.length; k += 2000) await query(`INSERT INTO evc VALUES ${ids.slice(k, k + 2000).map(x => `('${x}')`).join(',')}`, { quiet: true });
+    const sql = `CREATE OR REPLACE TEMP TABLE evd AS
+SELECT d.id, d.date, d.tmax / 10.0 AS tmax, d.tmin / 10.0 AS tmin, d.prcp / 10.0 AS prcp, d.snow::DOUBLE AS snow,
+  nullif(greatest(coalesce(d.wsf5, 0), coalesce(d.wsf2, 0)), 0) / 10.0 AS gust
+FROM read_parquet([${years.map(y => `'${dailyUrl(y)}'`).join(', ')}]) d
+WHERE d.date BETWEEN DATE '${d0}' AND DATE '${d1}' AND d.id IN (SELECT id FROM evc)`;
+    $('#evSql').textContent = sql;
+    await query(sql, { label: 'events' });
+    const stat = lastStat;
+    const top = async (col, dir, pos) => (await rowsOf(`SELECT id, strftime(date, '%Y-%m-%d') AS ds, ${col} AS v FROM evd
+        WHERE ${col} IS NOT NULL${pos ? ` AND ${col} > 0` : ''} ORDER BY ${col} ${dir}, date LIMIT 10`, { quiet: true }))
+      .map(r => ({ ...r, i: S.index.get(r.id) })).filter(r => r.i != null);
+    const T = { hot: await top('tmax', 'DESC'), cold: await top('tmin', 'ASC'), wet: await top('prcp', 'DESC', 1), snow: await top('snow', 'DESC', 1), gust: await top('gust', 'DESC', 1) };
+    const agg = (await rowsOf(`SELECT id, max(tmax) AS tx, min(tmin) AS tn, sum(prcp) AS p, max(prcp) AS pmax, sum(snow)::DOUBLE AS sn, max(gust) AS g FROM evd GROUP BY id`, { quiet: true }))
+      .map(r => ({ ...r, i: S.index.get(r.id) })).filter(r => r.i != null);
+    const tot = (await rowsOf(`SELECT count(*) AS n FROM evd`, { quiet: true }))[0];
+    $('#netstat').innerHTML = stat;
+    evStats = { d0, d1, T, agg, n: tot.n, inArea: ids.length, box: evBox ? boxText(evBox) : 'Map view' };
+    renderEvents(); mapEvents();
+  } catch (err) { fail(err.message || err); }
+}
+function renderEvents() {
+  const E = evStats; if (!E) return;
+  const list = (title, rows, fmt, color) => rows.length ? `<h3>${title}</h3><table class="grid"><tbody>` + rows.map((r, k) =>
+    `<tr class="click" data-ev="${r.i}|${r.ds}"><td class="n muted" style="width:18px">${k + 1}</td><td class="n" style="width:70px;font-weight:600;color:${color}">${fmt(r.v)}</td>
+     <td style="max-width:170px;overflow:hidden;text-overflow:ellipsis" title="${esc(S.name[r.i])} · ${S.id[r.i]}">${esc(S.name[r.i])} <span class="muted">${esc(S.state[r.i] || S.cc[r.i])}</span></td>
+     <td class="muted">${fmtShortDay(r.ds)}</td></tr>`).join('') + '</tbody></table>' : '';
+  $('#evOut').innerHTML = `<div class="kv">
+      <span class="k">Dates</span><span>${fmtDate(E.d0)} to ${fmtDate(E.d1)}</span>
+      <span class="k">Area</span><span>${esc(E.box)}</span>
+      <span class="k">Stations</span><span>${fmtInt(E.agg.length)} reported, of ${fmtInt(E.inArea)} in the area</span>
+      <span class="k">Readings</span><span>${fmtInt(E.n)} station-days</span>
+    </div>` +
+    list('Hottest', E.T.hot, v => fT(v), '#c33') + list('Coldest', E.T.cold, v => fT(v), '#1757ac') +
+    list('Wettest days', E.T.wet, v => fP(v), '#007a62') + list('Biggest snowfalls', E.T.snow, v => fS(v), '#6a4ce2') +
+    list('Strongest gusts', E.T.gust, v => fW(v), '#c4501a') +
+    (E.agg.length ? '' : '<p class="muted">No readings in that window.</p>');
+}
+function mapEvents() {
+  const E = evStats; if (!E) return;
+  const key = $('#evMap').value, cfg = EV_MAP[key];
+  const vals = new Map(); for (const r of E.agg) if (r[key] != null && isFinite(r[key])) vals.set(r.i, r[key]);
+  if (!vals.size) { setBaseView(); $('#legend').innerHTML = `<b>${cfg.title}</b><div class="muted" style="margin-top:4px">No station reported this.</div>`; return; }
+  setValueView(vals, { kind: cfg.kind, title: `${cfg.title}, ${fmtShortDay(E.d0)} to ${fmtDate(E.d1)}`, fmt: cfg.fmt, unitFn: cfg.unit });
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest('[data-ev]'); if (!a) return; e.preventDefault();
+  const [i, ds] = a.dataset.ev.split('|');
+  openStation(+i, { fly: true, year: +ds.slice(0, 4), window: [ds, ds] });
+});
+
+// =====================================================================================
+//  Records tab: monthly and all time records broken in the latest days
+// =====================================================================================
+let recRes = null, recPeriod = 7;
+const EL_INFO = {
+  tmax: { k: 'tx', better: (a, b) => a > b, fmt: v => fT(v), color: '#ec4647', all: 'Hottest on record', month: m => `Hottest ${MONTHS[m - 1]} day` },
+  tmin: { k: 'tn', better: (a, b) => a < b, fmt: v => fT(v), color: '#257de0', all: 'Coldest on record', month: m => `Coldest ${MONTHS[m - 1]} night` },
+  prcp: { k: 'px', better: (a, b) => a > b, fmt: v => fP(v), color: '#00b894', all: 'Wettest day on record', month: m => `Wettest ${MONTHS[m - 1]} day` },
+};
+function initRecords() {
+  $$('#recPeriod button').forEach(b => b.onclick = () => { recPeriod = +b.dataset.d; $$('#recPeriod button').forEach(x => x.classList.toggle('on', x === b)); });
+  $('#recRun').onclick = () => runRecords();
+  $('#recClear').onclick = () => { recRes = null; $('#recOut').innerHTML = ''; setBaseView(); };
+  if (!M.records) $('#recOut').innerHTML = `<div class="note" style="margin-top:0">This data build has no <code>records.parquet</code> yet. It is added the next time you run <code>refresh.sh</code> in the pipeline folder.</div>`;
+}
+async function runRecords() {
+  const out = $('#recOut');
+  if (!M.records) return initRecords();
+  const minY = +$('#recMin').value, lastMs = S.maxLast * 864e5;
+  const d1 = isoDay(new Date(lastMs)), d0 = isoDay(new Date(lastMs - (recPeriod - 1) * 864e5));
+  const ms = d0.slice(0, 8) + '01', Y1 = +d1.slice(0, 4), Ys = +ms.slice(0, 4), ymStart = Ys * 100 + +ms.slice(5, 7);
+  const through = M.records.through, ids = [];
+  for (let i = 0; i < S.n; i++) {
+    if (S.lastday[i] * 864e5 < Date.parse(d0) || Y1 - S.fy[i] + 1 < minY || !(S.nt[i] || S.np[i])) continue;
+    ids.push(S.id[i]);
+  }
+  if (!ids.length) { out.innerHTML = '<p class="muted">No station with that long a record reported in this period.</p>'; return; }
+  const dYears = yearsBetween(Ys, Y1, yearSet), mYears = yearsBetween(through + 1, Y1, monthlySet);
+  out.innerHTML = `<p class="small muted"><span class="spinner"></span> Checking ${fmtInt(ids.length)} stations against their records…</p>`;
+  try {
+    await query(`CREATE OR REPLACE TEMP TABLE rcid (id VARCHAR)`, { quiet: true });
+    for (let k = 0; k < ids.length; k += 2000) await query(`INSERT INTO rcid VALUES ${ids.slice(k, k + 2000).map(x => `('${x}')`).join(',')}`, { quiet: true });
+    const q1 = `-- readings from ${fmtDate(ms)} to the latest day, ${fmtDate(d1)}
+CREATE OR REPLACE TEMP TABLE rc_days AS
+SELECT id, date, tmax / 10.0 AS tmax, tmin / 10.0 AS tmin, prcp / 10.0 AS prcp
+FROM read_parquet([${dYears.map(y => `'${dailyUrl(y)}'`).join(', ')}])
+WHERE date BETWEEN DATE '${ms}' AND DATE '${d1}' AND id IN (SELECT id FROM rcid)`;
+    const q2 = `-- each station's best value per calendar month before that: records.parquet (to ${through}) plus the monthly files since
+CREATE OR REPLACE TEMP TABLE rc_prior AS
+WITH r AS (
+  SELECT id, month, tmax_hi AS tx, tmax_hi_year AS txy, tmin_lo AS tn, tmin_lo_year AS tny, prcp_max AS px, prcp_max_year AS pxy
+  FROM read_parquet('${BASE}records.parquet') WHERE id IN (SELECT id FROM rcid)${mYears.length ? `
+  UNION ALL
+  SELECT id, month, tmax_hi, year, tmin_lo, year, prcp_max, year
+  FROM read_parquet([${mYears.map(y => `'${monthlyUrl(y)}'`).join(', ')}], hive_partitioning = true)
+  WHERE year * 100 + month < ${ymStart} AND id IN (SELECT id FROM rcid)` : ''})
+SELECT id, month, round(max(tx)::DOUBLE, 1) AS tx, arg_max(txy, tx) AS txy, round(min(tn)::DOUBLE, 1) AS tn, arg_min(tny, tn) AS tny,
+  round(max(px)::DOUBLE, 1) AS px, arg_max(pxy, px) AS pxy
+FROM r GROUP BY id, month`;
+    const q3 = `-- days that beat both the earlier record and any earlier day in this window
+SELECT d.id, strftime(d.date, '%Y-%m-%d') AS ds, month(d.date) AS m, d.tmax, d.tmin, d.prcp,
+  pm.tx AS m_tx, pm.txy AS m_txy, pm.tn AS m_tn, pm.tny AS m_tny, pm.px AS m_px, pm.pxy AS m_pxy,
+  pa.tx AS a_tx, pa.txy AS a_txy, pa.tn AS a_tn, pa.tny AS a_tny, pa.px AS a_px, pa.pxy AS a_pxy,
+  d.wm_tx, d.wm_tn, d.wm_px, d.wa_tx, d.wa_tn, d.wa_px
+FROM (SELECT *, max(tmax) OVER wm AS wm_tx, min(tmin) OVER wm AS wm_tn, max(prcp) OVER wm AS wm_px,
+        max(tmax) OVER wa AS wa_tx, min(tmin) OVER wa AS wa_tn, max(prcp) OVER wa AS wa_px
+      FROM rc_days
+      WINDOW wm AS (PARTITION BY id, month(date) ORDER BY date ROWS BETWEEN UNBOUNDED PRECEDING AND 1 PRECEDING),
+             wa AS (PARTITION BY id ORDER BY date ROWS BETWEEN UNBOUNDED PRECEDING AND 1 PRECEDING)) d
+JOIN rc_prior pm ON pm.id = d.id AND pm.month = month(d.date)
+JOIN (SELECT id, max(tx) AS tx, arg_max(txy, tx) AS txy, min(tn) AS tn, arg_min(tny, tn) AS tny, max(px) AS px, arg_max(pxy, px) AS pxy
+      FROM rc_prior GROUP BY id) pa ON pa.id = d.id
+WHERE d.date >= DATE '${d0}'
+  AND ((pm.tx IS NOT NULL AND d.tmax > greatest(pm.tx, d.wm_tx)) OR (pm.tn IS NOT NULL AND d.tmin < least(pm.tn, d.wm_tn))
+       OR (pm.px IS NOT NULL AND d.prcp > 0 AND d.prcp > greatest(pm.px, d.wm_px)))`;
+    $('#recSql').textContent = [q1, q2, q3].join(';\n\n');
+    await query(q1, { label: 'records' }); const s1 = lastStat;
+    await query(q2, { quiet: true });
+    const rows = await rowsOf(q3, { quiet: true });
+    $('#netstat').innerHTML = s1;
+    const r10 = v => Math.round(v * 10);
+    const recs = [];
+    for (const r of rows) {
+      const i = S.index.get(r.id); if (i == null) continue;
+      for (const el of ['tmax', 'tmin', 'prcp']) {
+        const E = EL_INFO[el], k = E.k, v = r[el];
+        if (v == null || r['m_' + k] == null || (el === 'prcp' && !(v > 0))) continue;
+        const pick = (stored, yr, win) => win != null && (stored == null || E.better(win, stored)) ? { v: win, y: 'earlier this period' } : { v: stored, y: yr };
+        const pa = pick(r['a_' + k], r['a_' + k + 'y'], r['wa_' + k]), pm = pick(r['m_' + k], r['m_' + k + 'y'], r['wm_' + k]);
+        const beats = prev => prev.v != null && E.better(r10(v), r10(prev.v));
+        if (beats(pa)) recs.push({ i, ds: r.ds, m: r.m, el, scope: 'all', v, prev: pa.v, prevY: pa.y });
+        else if (beats(pm)) recs.push({ i, ds: r.ds, m: r.m, el, scope: 'month', v, prev: pm.v, prevY: pm.y });
+      }
+    }
+    recs.sort((a, b) => (a.scope === b.scope ? 0 : a.scope === 'all' ? -1 : 1) || (a.ds < b.ds ? 1 : a.ds > b.ds ? -1 : 0) || yearsOfRecord(b.i) - yearsOfRecord(a.i));
+    recRes = { recs, d0, d1, minY, checked: ids.length };
+    renderRecords();
+  } catch (err) { out.innerHTML = `<div class="err">${esc(err.message || err)}</div>`; }
+}
+function renderRecords() {
+  const R = recRes; if (!R) return;
+  const all = R.recs.filter(r => r.scope === 'all').length, st = new Set(R.recs.map(r => r.i)).size;
+  const label = r => r.scope === 'all' ? EL_INFO[r.el].all : EL_INFO[r.el].month(r.m);
+  const shown = R.recs.slice(0, 300);
+  $('#recOut').innerHTML = `<div class="kv">
+      <span class="k">Period</span><span>${fmtDate(R.d0)} to ${fmtDate(R.d1)}</span>
+      <span class="k">Checked</span><span>${fmtInt(R.checked)} stations with ${R.minY}+ years of data</span>
+      <span class="k">Found</span><span>${fmtInt(R.recs.length)} records at ${fmtInt(st)} stations, ${fmtInt(all)} of them all time</span>
+    </div>` + (R.recs.length ? `<div class="tablewrap" style="max-height:480px"><table class="grid"><thead><tr><th>Date</th><th>Station</th><th>Record</th><th class="n">Value</th></tr></thead><tbody>` +
+    shown.map(r => { const E = EL_INFO[r.el]; return `<tr class="click" data-ev="${r.i}|${r.ds}">
+      <td class="muted">${fmtShortDay(r.ds)}</td>
+      <td style="max-width:105px;overflow:hidden;text-overflow:ellipsis" title="${esc(S.name[r.i])} · ${esc(placeOf(r.i))} · ${S.id[r.i]} · ${yearsOfRecord(r.i)} years">${esc(S.name[r.i])}</td>
+      <td style="white-space:normal;line-height:1.25"><span style="color:${E.color};${r.scope === 'all' ? 'font-weight:650' : ''}">${label(r)}</span><br><span class="muted" style="font-size:11.5px">was ${E.fmt(r.prev)}, ${r.prevY}</span></td>
+      <td class="n" style="font-weight:600">${E.fmt(r.v)}</td></tr>`; }).join('') +
+    `</tbody></table></div>${R.recs.length > 300 ? '<p class="small muted">First 300 shown.</p>' : ''}` : '<p class="muted">No records broken in this period.</p>');
+  // map: one marker per station, its most notable record (all time first)
+  setBaseView();
+  const best = new Map(); for (const r of R.recs) if (!best.has(r.i)) best.set(r.i, []); for (const r of R.recs) best.get(r.i).push(r);
+  for (const [i, list] of best) {
+    const r = list[0], E = EL_INFO[r.el];
+    L.circleMarker([S.lat[i], S.lon[i]], { radius: r.scope === 'all' ? 8 : 5.5, color: r.scope === 'all' ? '#191919' : '#fff', weight: r.scope === 'all' ? 2 : 1.2, fillColor: E.color, fillOpacity: .95 })
+      .bindTooltip(`<b>${esc(S.name[i])}</b><br>` + list.map(x => `${fmtShortDay(x.ds)}: ${label(x)}, ${EL_INFO[x.el].fmt(x.v)}`).join('<br>'))
+      .on('click', () => openStation(i, { fly: true, year: +r.ds.slice(0, 4), window: [r.ds, r.ds] })).addTo(overlay);
+  }
+  $('#legend').innerHTML = `<b>Records, ${fmtShortDay(R.d0)} to ${fmtDate(R.d1)}</b>
+    <div style="margin-top:4px"><span class="sw" style="background:#ec4647"></span>Hottest</div><div><span class="sw" style="background:#257de0"></span>Coldest</div>
+    <div><span class="sw" style="background:#00b894"></span>Wettest</div><div class="muted" style="margin-top:3px">Large ringed dots are all time records</div>`;
+}
+
+// =====================================================================================
+//  SQL tab
+// =====================================================================================
+const EXAMPLES = [
+  ['Hottest readings of a year', `-- The 25 highest temperatures anywhere in 2023
+SELECT s.name, s.state, s.country, d.date, d.tmax
+FROM daily(2023) d
+JOIN stations s USING (id)
+WHERE d.tmax IS NOT NULL
+ORDER BY d.tmax DESC
+LIMIT 25;`],
+  ['Map: rain over one week', `-- Returns id + value, so it is drawn on the map
+SELECT id, sum(prcp) AS value
+FROM daily(2005)
+WHERE date BETWEEN '2005-08-25' AND '2005-08-31'
+GROUP BY id
+HAVING count(prcp) >= 5;`],
+  ['Map: July anomaly vs normal', `SELECT m.id, round(m.tmean - n.tmean, 2) AS value
+FROM monthly(2023) m
+JOIN normals n USING (id, month)
+WHERE m.month = 7 AND m.n_tmax >= 20 AND m.n_tmin >= 20;`],
+  ['One station, warmest years', `-- Central Park, New York
+SELECT year, round(avg(tmax), 2) AS avg_high, count(tmax) AS days
+FROM station('USW00094728')
+GROUP BY year
+HAVING count(tmax) > 330
+ORDER BY avg_high DESC
+LIMIT 15;`],
+  ['One station, 90°F days per year', `SELECT year, count(*) FILTER (tmax >= 32.2) AS days_90f
+FROM station('USW00094728')
+GROUP BY year
+ORDER BY year;`],
+  ['Longest records by country', `SELECT country, count(*) AS stations,
+  min(year(first_date)) AS earliest,
+  max(year(last_date) - year(first_date) + 1) AS longest_record_years
+FROM stations
+GROUP BY country
+ORDER BY stations DESC
+LIMIT 30;`],
+  ['Decade by decade (many files)', `-- Touches 50 year files: watch the request count
+SELECT (year // 10) * 10 AS decade, count(*) AS station_days,
+  count(DISTINCT id) AS stations
+FROM daily(1970, 2019)
+GROUP BY decade
+ORDER BY decade;`],
+  ['How the files are laid out', `-- Row group statistics are what make range requests skip data
+SELECT row_group_id, row_group_num_rows, stats_min, stats_max
+FROM parquet_metadata('${'{DAILY_2005}'}')
+WHERE path_in_schema = 'date';`],
+];
+let sqlResult = null;
+function initSql() {
+  $('#sqlEx').innerHTML += EXAMPLES.map((e, k) => `<option value="${k}">${esc(e[0])}</option>`).join('');
+  $('#sqlEx').onchange = () => {
+    const e = EXAMPLES[+$('#sqlEx').value]; if (!e) return;
+    const y = yearSet.has(2005) ? 2005 : M.years.at(-1).year;
+    $('#sqlText').value = e[1].replace('{DAILY_2005}', dailyUrl(y)); $('#sqlEx').value = '';
+  };
+  $('#sqlText').value = EXAMPLES[0][1];
+  $('#sqlText').addEventListener('keydown', e => {
+    if ((e.ctrlKey || e.metaKey) && e.key === 'Enter') { e.preventDefault(); runSql(); }
+    if (e.key === 'Tab') { e.preventDefault(); const t = e.target, s = t.selectionStart; t.setRangeText('  ', s, t.selectionEnd, 'end'); }
+  });
+  $('#sqlRun').onclick = runSql;
+  $('#sqlCsv').onclick = () => {
+    if (!sqlResult) return;
+    const cols = Object.keys(sqlResult[0] || {}), q = v => v == null ? '' : /[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : v;
+    const csv = [cols.join(','), ...sqlResult.map(r => cols.map(c => q(r[c])).join(','))].join('\n');
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv' })); a.download = 'ghcn-query.csv'; a.click();
+  };
+}
+async function runSql() {
+  const msg = $('#sqlMsg'), wrap = $('#sqlTableWrap');
+  let sql = $('#sqlText').value.trim().replace(/;\s*$/, '');
+  if (!sql) return;
+  $('#sqlRun').disabled = true; msg.innerHTML = '<p class="small muted"><span class="spinner"></span> Running…</p>';
+  try {
+    sql = expandHelpers(sql);
+    const res = await query(sql, { label: 'sql' });
+    const rows = toRows(res); sqlResult = rows;
+    const cols = res.schema.fields.map(f => f.name);
+    const numeric = new Set(res.schema.fields.filter(f => /^(Int|Uint|Float|Decimal)/.test(String(f.type))).map(f => f.name));
+    const shown = rows.slice(0, 1000);
+    const fmtCell = (v, c) => v == null ? '<span class="muted">null</span>' : numeric.has(c) && typeof v === 'number' && !Number.isInteger(v) ? +v.toFixed(4) : esc(v);
+    wrap.innerHTML = `<table class="grid"><thead><tr>${cols.map(c => `<th class="${numeric.has(c) ? 'n' : ''}">${esc(c)}</th>`).join('')}</tr></thead><tbody>` +
+      shown.map(r => `<tr${r.id && S.index.has(r.id) ? ` class="click" data-open="${S.index.get(r.id)}"` : ''}>${cols.map(c => `<td class="${numeric.has(c) ? 'n' : ''}">${fmtCell(r[c], c)}</td>`).join('')}</tr>`).join('') + '</tbody></table>';
+    wrap.style.display = rows.length ? 'block' : 'none';
+    let mapped = '';
+    if (cols.includes('id') && cols.includes('value') && numeric.has('value')) {
+      const vals = new Map(); for (const r of rows) { const i = S.index.get(r.id); if (i != null && r.value != null && isFinite(r.value)) vals.set(i, Number(r.value)); }
+      if (vals.size) {
+        const arr = [...vals.values()], neg = quantile(arr, .05) < 0;
+        setValueView(vals, { kind: neg ? 'div' : 'seq', title: 'Query result: value', fmt: v => (+v.toFixed(3)).toLocaleString(), domain: neg ? (() => { const h = Math.max(Math.abs(quantile(arr, .02)), Math.abs(quantile(arr, .98))); return [-h, 0, h]; })() : null });
+        mapped = ` · ${fmtInt(vals.size)} stations mapped`;
+      }
+    }
+    msg.innerHTML = `<p class="small muted">${fmtInt(rows.length)} rows${rows.length > 1000 ? ', first 1,000 shown' : ''}${mapped}</p>`;
+    $('#sqlCsv').disabled = !rows.length;
+  } catch (e) {
+    msg.innerHTML = `<div class="err">${esc(e.message || e)}</div>`; wrap.style.display = 'none';
+  } finally { $('#sqlRun').disabled = false; }
+}
+
+// =====================================================================================
+//  Tabs, hash routing, units, data source
+// =====================================================================================
+function setTab(t) {
+  $$('#tabs button').forEach(b => b.classList.toggle('on', b.dataset.tab === t));
+  $$('.panel').forEach(p => p.classList.toggle('on', p.id === 'p-' + t));
+  if (t === 'stations' && view.mode !== 'base' && !stormRows.length) setBaseView();
+  if (t === 'storm' && HURRICANE_URL && !ARCH && S.n) renderPicker();
+  if (t === 'events') evLayer.addTo(map); else { evLayer.remove(); stopDraw(); }
+  setHash({ view: t });
+}
+$$('#tabs button').forEach(b => b.onclick = () => setTab(b.dataset.tab));
+let hashLock = false;
+function setHash(kv) {
+  if (hashLock) return;
+  const h = new URLSearchParams(location.hash.slice(1));
+  for (const k in kv) { if (kv[k] === '' || kv[k] == null) h.delete(k); else h.set(k, kv[k]); }
+  if (h.get('view') !== 'storm') { h.delete('pts'); h.delete('name'); h.delete('r'); }
+  if (h.get('view') !== 'events') h.delete('ev');
+  const s = h.toString().replace(/%2C/g, ',').replace(/%3B/g, ';');
+  history.replaceState(null, '', s ? '#' + s : location.pathname + location.search);
+}
+async function applyHash() {
+  const h = new URLSearchParams(location.hash.slice(1));
+  hashLock = true;
+  setTab(h.get('view') || 'stations');
+  hashLock = false;
+  if (h.get('pts')) {
+    $('#stName').value = h.get('name') || '';
+    $('#stPts').value = h.get('pts').split(';').join('\n');
+    $('#stR').value = h.get('r') || 150; $('#stRV').textContent = `${$('#stR').value} km`;
+    setTab('storm');
+    await runStorm({ fromHash: true });
+  }
+  if (h.get('ev')) {   // ev=from,to[,south,west,north,east]
+    const [a, b, ...bx] = h.get('ev').split(',');
+    $('#evFrom').value = a; $('#evTo').value = b || a;
+    setEvBox(bx.length === 4 && bx.every(v => isFinite(+v)) ? L.latLngBounds([+bx[0], +bx[1]], [+bx[2], +bx[3]]) : null);
+    if (evBox) map.fitBounds(evBox.pad(.1));
+    await runEvents({ fromHash: true });
+  }
+  const sid = h.get('station');
+  if (sid && S.index.has(sid)) openStation(S.index.get(sid), { fly: !h.get('pts'), year: +h.get('year') || null });
+}
+
+function setUnits(u) {
+  UNITS = u; localStorage.setItem('cse.units', u);
+  $$('#unitSeg button').forEach(b => b.classList.toggle('on', b.dataset.u === u));
+}
+$$('#unitSeg button').forEach(b => b.onclick = () => {
+  setUnits(b.dataset.u);
+  if (cur && $('#drawer').classList.contains('open')) renderStation(+$('#yearSel').value);
+  if (view.mode === 'values') {
+    if ($('#p-snapshot').classList.contains('on')) runSnapshot();
+    else if ($('#p-storm').classList.contains('on') && stormCtx) showStormDay(stormCtx.cur);
+    else if ($('#p-events').classList.contains('on') && evStats) { renderEvents(); mapEvents(); }
+  }
+  if ($('#p-records').classList.contains('on') && recRes) renderRecords();
+});
+setUnits(UNITS);
+$('#dataBtn').onclick = () => {
+  const v = prompt('URL of the folder that holds latest.json (your R2 bucket or custom domain):', DATA);
+  if (v) { localStorage.setItem('cse.data', v); location.reload(); }
+};
+
+// =====================================================================================
+//  Boot
+// =====================================================================================
+const steps = [];
+function bootStep(text) { steps.forEach(s => s.className = 'done'); const d = document.createElement('div'); d.className = 'cur'; d.textContent = text; $('#bootSteps').appendChild(d); steps.push(d); }
+async function boot() {
+  try {
+    resizeCanvas();
+    bootStep('Loading DuckDB (WebAssembly)');
+    await initDuckDB();
+    bootStep('Reading the manifest');
+    let version;
+    try { version = (await (await fetch(DATA + 'latest.json', { cache: 'no-cache' })).json()).version; }
+    catch (e) { throw new Error(`Could not read ${DATA}latest.json. Check the data URL and the bucket's CORS policy.`); }
+    BASE = `${DATA}${version}/`;
+    M = await (await fetch(BASE + 'manifest.json')).json();
+    M.years.forEach(y => yearSet.add(y.year)); M.monthly.forEach(y => monthlySet.add(y));
+    $('#meta').textContent = `${fmtInt(M.stations)} stations · ${fmtInt(M.daily_rows)} station-days · ${M.years[0].year} to ${M.years.at(-1).year}`;
+    bootStep(`Loading ${fmtInt(M.stations)} stations`);
+    await loadStations();
+    initStationsTab(); initSnapshot(); initSql(); initEvents(); initRecords();
+    $('#stRV').textContent = `${$('#stR').value} km`;
+    legendBase(); draw();
+    steps.forEach(s => s.className = 'done');
+    $('#boot').style.display = 'none';
+    await applyHash();
+    window.__cse = { S, draw, map, query };   // handy for poking around in the console
+    window.__ready = true;
+  } catch (e) {
+    console.error(e);
+    $('#bootErr').innerHTML = `<div class="err">${esc(e.message || e)}</div>
+      <p class="small muted">Data URL: <span class="mono">${esc(DATA)}</span><br>Set another with <span class="mono">?data=https://your-bucket-domain/</span> or the button below.</p>
+      <button class="btn ghost" onclick="document.getElementById('dataBtn').click()">Change data URL</button>`;
+    window.__bootError = String(e.message || e);
+  }
+}
+window.addEventListener('hashchange', () => { if (S.n) applyHash(); });
+boot();
+</script>
+</body>
+</html>

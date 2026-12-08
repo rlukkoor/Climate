@@ -1,0 +1,13 @@
+{
+  "rules": [
+    {
+      "allowed": {
+        "origins": ["https://YOUR-APP.pages.dev", "http://localhost:8788"],
+        "methods": ["GET", "HEAD"],
+        "headers": ["range", "if-match", "if-none-match", "if-modified-since"]
+      },
+      "exposeHeaders": ["Content-Length", "Content-Range", "ETag", "Accept-Ranges"],
+      "maxAgeSeconds": 86400
+    }
+  ]
+}

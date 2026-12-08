@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+__MACOSX/
+
+# zips from Claude and any build artifacts
+*.zip
+dist/
+.wrangler/
+node_modules/
+
+# pipeline: downloads, builds and caches (GBs, and rebuilt by the scripts)
+climate-station-explorer/pipeline/raw/
+climate-station-explorer/pipeline/out/
+climate-station-explorer/pipeline/tmp/
+*.duckdb
+*.duckdb.wal
+*.part
+*.parquet
+__pycache__/
+*.pyc
+.venv/
+
+# secrets, if any ever land here
+.env
+.dev.vars
